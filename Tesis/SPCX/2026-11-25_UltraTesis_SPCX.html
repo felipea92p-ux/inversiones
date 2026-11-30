@@ -1,0 +1,1119 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>SpaceX por las nubes</title>
+<meta name="description" content="Ultra Tesis de SpaceX (SPCX, Nasdaq, en dólares) con el método QG de doce pasos: NO por precio, valor ≈US$40 (28 a 58) frente a US$124,90. Anexo del 25-nov: documentos oficiales, potencial oculto y caso muy optimista corregido (≈104 a 110). Anexo del 30-nov: licencia de la FCC y bonos de 44 mil M, sin cambio de veredicto.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Concepto: la tesis se lee de arriba abajo en los doce pasos; el termómetro de precio del héroe es el hilo visual. Identidad de la serie Ultra Tesis (papel cálido, arcilla, cielo, musgo). */
+:root{
+  --paper:#faf9f5; --paper2:#f3f1e8; --card:#fffefb;
+  --ink:#141413; --ink2:#3a3935; --muted:#6a685f;
+  --line:#e8e6dc; --line2:#d5d2c4;
+  --clay:#d97757; --clay-ink:#b0502c; --clay-bg:#f8e5dc;
+  --sky:#6a9bcc; --sky-ink:#3b6b9a; --sky-bg:#e2ecf5;
+  --moss:#788c5d; --moss-ink:#566741; --moss-bg:#e8eddf;
+  --stone:#b0aea5; --oat:#ece9dd;
+  --serif:'Lora',Georgia,'Times New Roman',serif;
+  --sans:'Poppins','Helvetica Neue',Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--paper:#141413;--paper2:#1c1b19;--card:#1d1c1a;--ink:#faf9f5;--ink2:#d9d7cc;--muted:#a6a499;--line:#2f2e2a;--line2:#413f39;--clay:#e18a6b;--clay-ink:#efa88e;--clay-bg:#3a2820;--sky:#7fb0dd;--sky-ink:#a3c8e8;--sky-bg:#212d39;--moss:#93a876;--moss-ink:#b2c498;--moss-bg:#272e20;--stone:#6f6d64;--oat:#262522;color-scheme:dark}
+}
+:root[data-theme="dark"]{--paper:#141413;--paper2:#1c1b19;--card:#1d1c1a;--ink:#faf9f5;--ink2:#d9d7cc;--muted:#a6a499;--line:#2f2e2a;--line2:#413f39;--clay:#e18a6b;--clay-ink:#efa88e;--clay-bg:#3a2820;--sky:#7fb0dd;--sky-ink:#a3c8e8;--sky-bg:#212d39;--moss:#93a876;--moss-ink:#b2c498;--moss-bg:#272e20;--stone:#6f6d64;--oat:#262522;color-scheme:dark}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.4rem)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.74 var(--serif);-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-left:max(0px,env(safe-area-inset-left,0px));padding-right:max(0px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--paper)}
+svg{max-width:100%}
+a{color:var(--clay-ink);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:2px solid var(--sky);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.5rem .8rem;z-index:100}
+.skip:focus{left:.5rem;top:.5rem}
+strong,b{font-weight:600}
+h1,h2,h3,h4{font-family:var(--sans);color:var(--ink);font-weight:600;letter-spacing:-.012em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.5rem,8.6vw,4.9rem);line-height:1.03;letter-spacing:-.03em}
+h2{font-size:clamp(1.55rem,4.6vw,2.3rem);line-height:1.15;margin:0 0 1.1rem}
+h3{font-size:1.18rem;line-height:1.3;margin:2.1rem 0 .6rem}
+p{margin:0 0 1.15rem}
+.col{max-width:42rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wide{max-width:62rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sn{display:block;font:500 .86rem/1.2 var(--sans);color:var(--clay-ink);margin-bottom:.55rem}
+.small{font-size:.9rem;color:var(--muted);line-height:1.55}
+.muted{color:var(--muted)}
+.lede{font-size:clamp(1.1rem,2.5vw,1.3rem);line-height:1.62;color:var(--ink2);max-width:36rem}
+.nb{white-space:nowrap}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--paper);border-bottom:1px solid var(--line)}
+.top-in{max-width:62rem;margin:0 auto;padding:.55rem max(16px,env(safe-area-inset-right,0px)) .55rem max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.brand{font:600 .88rem var(--sans);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.brand span{color:var(--muted);font-weight:400}
+.tools{display:flex;gap:.4rem;flex-shrink:0}
+.btn{white-space:nowrap;font:500 .8rem var(--sans);padding:.4rem .75rem;border-radius:999px;border:1px solid var(--line2);background:var(--card);color:var(--ink);cursor:pointer;line-height:1.2}
+.btn:hover{background:var(--oat)}
+.prog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--clay);transform:scaleX(0);transform-origin:left}
+.idx{border-top:1px solid var(--line);background:var(--paper);max-height:70vh;overflow:auto}
+.idx ol{list-style:none;margin:0 auto;padding:.5rem max(16px,env(safe-area-inset-right,0px)) .9rem max(16px,env(safe-area-inset-left,0px));max-width:62rem;display:grid;gap:.1rem;grid-template-columns:1fr}
+@media(min-width:720px){.idx ol{grid-template-columns:1fr 1fr 1fr}}
+.idx a{display:block;font:500 .86rem/1.3 var(--sans);color:var(--ink2);text-decoration:none;padding:.42rem 0}
+.idx a b{color:var(--clay-ink);margin-right:.35rem}
+.hero{padding-top:2.4rem;padding-bottom:1.4rem}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:minmax(0,1fr)}
+@media(min-width:880px){.hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:3rem;align-items:start}}
+.hero .kick{font:400 .92rem/1.5 var(--sans);color:var(--muted);margin:0 0 1.1rem}
+.hero h1{margin-bottom:1.3rem}
+.verdict{border-left:4px solid var(--clay);padding:.15rem 0 .15rem 1.05rem;margin:1.8rem 0 1.4rem}
+.verdict .vs{font:500 .84rem var(--sans);color:var(--muted);margin:0 0 .15rem}
+.verdict .vb{font:600 clamp(1.8rem,6vw,2.9rem)/1.06 var(--sans);letter-spacing:-.025em;margin:0 0 .5rem}
+.verdict .vt{margin:0;font-size:1rem;line-height:1.55;color:var(--ink2)}
+.hero-note{font-size:1.02rem;color:var(--ink2);max-width:36rem}
+.staff-cap{font:400 .8rem/1.45 var(--sans);color:var(--muted);margin:.4rem 0 0}
+.legend-tags{display:flex;flex-wrap:wrap;gap:.45rem .9rem;margin:1.2rem 0 0;font:400 .8rem/1.4 var(--sans);color:var(--muted)}
+.legend-tags span{display:inline-flex;align-items:center;gap:.4rem}
+.sec{padding:3.4rem 0 .6rem;border-top:1px solid var(--line);margin-top:2.6rem}
+.pull{font:italic 500 1.28rem/1.55 var(--serif);color:var(--ink);margin:1.8rem 0;padding-left:1.1rem;border-left:3px solid var(--clay)}
+.pull small{display:block;font:400 .82rem var(--sans);font-style:normal;color:var(--muted);margin-top:.45rem}
+.callout{background:var(--paper2);border-left:3px solid var(--clay);padding:1rem 1.15rem;margin:1.6rem 0}
+.callout.sky{border-left-color:var(--sky)}
+.callout.moss{border-left-color:var(--moss)}
+.callout h4{font:600 .98rem/1.3 var(--sans);margin:0 0 .45rem}
+.callout p:last-child,.callout ul:last-child,.callout ol:last-child{margin-bottom:0}
+.callout ul,.callout ol{margin:.4rem 0 .7rem;padding-left:1.15rem}
+.callout li{margin:.25rem 0}
+ul.clean,ol.clean{padding-left:1.2rem;margin:.4rem 0 1.2rem}
+ul.clean li,ol.clean li{margin:.35rem 0}
+.pause{margin:2rem 0;padding:1.1rem 1.2rem;background:var(--sky-bg);border-radius:6px 22px 6px 22px}
+.pause h4{font:600 .95rem var(--sans);color:var(--sky-ink);margin:0 0 .4rem}
+.pause p{margin:0 0 .6rem}
+.pause summary{color:var(--sky-ink)}
+.tg{display:inline-block;font:600 .64rem/1 var(--sans);padding:.22rem .48rem .24rem;border-radius:99px;vertical-align:.1em;white-space:nowrap;margin-left:.15rem}
+.tg.h{background:var(--moss-bg);color:var(--moss-ink)}
+.tg.i{background:var(--sky-bg);color:var(--sky-ink)}
+.tg.s{background:var(--clay-bg);color:var(--clay-ink)}
+.tg.x{background:var(--oat);color:var(--muted)}
+.tg.l{border:1px dashed var(--muted);color:var(--muted)}
+.fig{margin:2.2rem auto;padding:1.05rem 1.05rem .85rem;border:1px solid var(--line);border-radius:14px;background:var(--card);max-width:50rem}
+.fig h4{font:600 1.02rem/1.3 var(--sans);margin:0 0 .2rem}
+.fig .sub{color:var(--muted);font-size:.9rem;margin:0 0 .7rem;line-height:1.5}
+.fig .src{color:var(--muted);font:400 .76rem/1.45 var(--sans);margin:.7rem 0 0}
+.legend{display:flex;gap:.4rem 1.1rem;flex-wrap:wrap;font:500 .78rem var(--sans);color:var(--ink2);margin:.1rem 0 .5rem}
+.legend i{display:inline-block;width:.72rem;height:.72rem;border-radius:2px;margin-right:.38rem;vertical-align:-1px}
+.legend i.ln{height:3px;vertical-align:.2em;width:1rem}
+.chart{display:block;max-width:100%;overflow:visible}
+.chart .gl{stroke:var(--line);stroke-width:1}
+.chart .ax{fill:var(--muted);font:500 11px var(--sans)}
+.chart .axb{fill:var(--ink2);font:500 11.5px var(--sans)}
+.chart .vl{fill:var(--ink);font:600 10.5px var(--sans);paint-order:stroke;stroke:var(--card);stroke-width:3.5px;stroke-linejoin:round}
+.chart .nt{fill:var(--ink2);font:italic 400 12px var(--serif)}
+.chart [data-tip]{cursor:pointer}
+.tip{position:fixed;z-index:80;pointer-events:none;background:var(--ink);color:var(--paper);font:400 .78rem/1.4 var(--sans);padding:.45rem .65rem;border-radius:8px;max-width:15rem;opacity:0;transition:opacity .12s}
+.tip.on{opacity:1}
+.rows{display:grid;gap:.85rem}
+.row{display:grid;gap:.25rem}
+.row .rl{display:flex;justify-content:space-between;gap:.8rem;font:500 .86rem/1.3 var(--sans)}
+.row .rl em{font-style:normal;color:var(--muted);font-weight:400}
+.bar{height:11px;border-radius:3px;background:var(--oat);position:relative;overflow:hidden}
+.bar>i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--stone)}
+.bar.b>i{background:var(--clay)}
+.bar.sky>i{background:var(--sky)}
+.bar.moss>i{background:var(--moss)}
+.stack100{display:flex;height:34px;border-radius:6px;overflow:hidden;font:600 .74rem var(--sans)}
+.stack100>span{display:flex;align-items:center;justify-content:center;color:#141413;min-width:0;white-space:nowrap;overflow:hidden}
+.twin{display:grid;gap:1rem;margin:1.8rem 0}
+@media(min-width:760px){.twin{grid-template-columns:1fr 1fr}}
+.machine{padding:1.1rem 1.15rem;border-radius:16px}
+.machine.mis{background:var(--clay-bg)}
+.machine.ma{background:var(--sky-bg)}
+.machine h3{margin:0 0 .35rem;font-size:1.08rem}
+.machine .big{font:600 1.9rem/1 var(--sans);letter-spacing:-.02em;margin:.2rem 0 .1rem}
+.machine p{font-size:.97rem;line-height:1.6;margin:.4rem 0 0}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.4rem 0;border-top:1.5px solid var(--ink)}
+table{border-collapse:collapse;width:100%;font:400 .88rem/1.5 var(--sans);min-width:34rem}
+th{font:600 .76rem var(--sans);text-align:left;color:var(--muted);border-bottom:1px solid var(--line2);padding:.55rem .65rem;background:var(--paper)}
+td{padding:.6rem .65rem;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hi td{background:var(--clay-bg)}
+.st{display:inline-flex;align-items:center;gap:.4rem;font:600 .78rem var(--sans);white-space:nowrap}
+.st::before{content:"";width:.62rem;height:.62rem;border-radius:50%;background:var(--moss)}
+.st.p::before{background:transparent;border:2px solid var(--stone)}
+.st.w::before{background:var(--clay);border-radius:2px}
+.st.ok{color:var(--moss-ink)}
+.st.p{color:var(--muted)}
+.st.w{color:var(--clay-ink)}
+details{border-top:1px solid var(--line);margin:1.3rem 0;padding:.1rem 0}
+details>summary{cursor:pointer;list-style:none;font:600 .95rem var(--sans);padding:.75rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"+";font:500 1.3rem/1 var(--sans);color:var(--clay-ink)}
+details[open]>summary::after{content:"−"}
+.widget{border:1px solid var(--line2);border-radius:20px;background:var(--paper2);padding:1.2rem 1.15rem 1.3rem;margin:2.2rem auto;max-width:50rem}
+.widget h4{font:600 1.08rem/1.3 var(--sans);margin:0 0 .3rem}
+.widget .wsub{font-size:.92rem;color:var(--muted);margin:0 0 .6rem;line-height:1.5}
+.wgrid{display:grid;gap:1.4rem}
+@media(min-width:760px){.wgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem}}
+.ctl{display:grid;gap:.1rem;margin:.8rem 0}
+.ctl label{display:flex;justify-content:space-between;gap:1rem;font:500 .87rem/1.35 var(--sans)}
+.ctl output{font:600 .92rem var(--sans);color:var(--clay-ink);white-space:nowrap}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:32px;background:transparent;cursor:pointer;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--line2);border-radius:99px}
+input[type=range]::-moz-range-track{height:4px;background:var(--line2);border-radius:99px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-10px;border-radius:50%;background:var(--clay);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--clay)}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--clay);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--clay)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.25rem 0 .2rem}
+.chip{font:500 .8rem/1.2 var(--sans);padding:.46rem .8rem;border-radius:999px;border:1px solid var(--line2);background:var(--card);color:var(--ink2);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.outs{display:grid;gap:.75rem;margin-top:.4rem}
+.out{padding:.75rem .9rem;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.out .ol{font:500 .76rem var(--sans);color:var(--muted);margin:0 0 .15rem}
+.out .ov{font:600 1.4rem/1.15 var(--sans);letter-spacing:-.015em;margin:0}
+.out .od{font:400 .84rem/1.45 var(--sans);color:var(--ink2);margin:.25rem 0 0}
+.out.act{border-color:var(--clay);background:var(--clay-bg)}
+.outs.g2{margin:1.4rem 0}
+table.tight{font-size:.84rem}
+table.tight td,table.tight th{padding-left:.5rem;padding-right:.5rem}
+@media(min-width:900px){.scroll.w2{margin-left:-3rem;margin-right:-3rem}}
+@media(min-width:640px){.outs.g2{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.widget,.fig{margin-left:-3rem;margin-right:-3rem}}
+.tl{list-style:none;margin:1.6rem 0;padding:0;border-left:2px solid var(--line2)}
+.tl li{position:relative;padding:0 0 1.2rem 1.3rem}
+.tl li::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--clay)}
+.tl .d{font:600 .86rem var(--sans);color:var(--clay-ink);margin:0}
+.tl .t{margin:.1rem 0 0;font-size:.97rem;line-height:1.55}
+.bias{display:grid;gap:.9rem;margin:1.6rem 0}
+.bias article{padding:1rem 1.1rem;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.bias h4{font:600 1rem/1.3 var(--sans);margin:0 0 .35rem}
+.bias p{margin:0 0 .5rem;font-size:.98rem;line-height:1.62}
+.bias p:last-child{margin:0}
+.bias .anti{color:var(--moss-ink);font:500 .9rem/1.55 var(--sans);margin-top:.6rem}
+.note{display:grid;gap:.9rem}
+.note label{font:500 .86rem/1.35 var(--sans);display:grid;gap:.3rem}
+.note textarea{font:400 1rem/1.5 var(--serif);padding:.6rem .7rem;border:1px solid var(--line2);border-radius:10px;background:var(--card);color:var(--ink);width:100%;min-height:7rem;resize:vertical}
+.msg{font:500 .84rem var(--sans);color:var(--moss-ink);min-height:1.2rem;margin:.2rem 0 0}
+pre.code{background:var(--paper2);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;font:400 .82rem/1.55 ui-monospace,Menlo,monospace;overflow-x:auto;white-space:pre-wrap;color:var(--ink2)}
+footer{margin-top:4rem;padding:2.2rem 0 3rem;border-top:1px solid var(--line);background:var(--paper2)}
+footer p{font:400 .84rem/1.6 var(--sans);color:var(--muted)}
+@media(max-width:640px){
+  table.stack{min-width:0;display:block}
+  table.stack thead{display:none}
+  table.stack tbody{display:block}
+  table.stack tr{display:block;padding:.8rem 0;border-bottom:1px solid var(--line2)}
+  table.stack td{display:block;border:0;padding:.2rem 0;text-align:left!important;white-space:normal}
+  table.stack td:first-child{font-weight:600}
+  table.stack td[data-l]::before{content:attr(data-l);display:block;font:600 .68rem var(--sans);color:var(--muted);margin-bottom:.05rem}
+}
+.live{margin:0 0 .9rem;padding:.75rem .9rem;border:1px solid var(--line2);border-radius:12px;background:var(--card);font-family:var(--sans)}
+.live .lh{display:flex;align-items:center;gap:.45rem;font:500 .76rem/1.3 var(--sans);color:var(--muted);margin:0}
+.live .dot{flex-shrink:0;width:.5rem;height:.5rem;border-radius:50%;background:var(--stone)}
+.live.on .dot{background:var(--moss);animation:lpulse 2s infinite}
+.live.stale .dot{background:var(--clay)}
+@keyframes lpulse{50%{opacity:.35}}
+.live .lp{font:600 1.9rem/1.1 var(--sans);letter-spacing:-.02em;margin:.2rem 0 0;font-variant-numeric:tabular-nums}
+.live .lc{font:500 .9rem var(--sans);margin-left:.45rem;letter-spacing:0}
+.live .lc.up{color:var(--moss-ink)}.live .lc.dn{color:var(--clay-ink)}
+.live .lz{font:500 .86rem/1.45 var(--sans);color:var(--ink);margin:.35rem 0 0}
+.live .lm{font:400 .78rem/1.45 var(--sans);color:var(--muted);margin:.3rem 0 0}
+.live .btn{margin-top:.5rem}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top">
+  <div class="top-in">
+    <div class="brand">SpaceX (SPCX, USD) <span>Ultra Tesis 25 nov 2026 · anexo 30 nov</span></div>
+    <div class="tools">
+      <button class="btn" id="idxBtn" aria-expanded="false" aria-controls="idx" type="button">Índice</button>
+      <button class="btn" id="themeBtn" type="button">Modo oscuro</button>
+    </div>
+  </div>
+  <nav class="idx" id="idx" hidden aria-label="Índice">
+    <ol>
+      <li><a href="#veredicto"><b>·</b>El veredicto</a></li>
+      <li><a href="#anexo30"><b>+</b>Anexo 30-nov: FCC y bonos de 44 mil M</a></li>
+      <li><a href="#anexo"><b>+</b>Anexo 25-nov: caso optimista</a></li>
+      <li><a href="#lectores"><b>·</b>Verificador y abogado del diablo</a></li>
+      <li><a href="#caducidad"><b>·</b>Caducidad que cierra esta tesis</a></li>
+      <li><a href="#paso0"><b>0</b>Punto de partida</a></li>
+      <li><a href="#paso1"><b>1</b>El mecanismo en una frase</a></li>
+      <li><a href="#paso2"><b>2</b>Knock-outs</a></li>
+      <li><a href="#paso3"><b>3</b>Tres fosos distintos</a></li>
+      <li><a href="#paso4"><b>4</b>Scuttlebutt</a></li>
+      <li><a href="#paso5"><b>5</b>Motor de reinversión</a></li>
+      <li><a href="#paso6"><b>6</b>Gestión e incentivos</a></li>
+      <li><a href="#paso7"><b>7</b>Percepción variante</a></li>
+      <li><a href="#paso8"><b>8</b>Pre-mortem</a></li>
+      <li><a href="#paso9"><b>9</b>El precio como pregunta</a></li>
+      <li><a href="#paso10"><b>10</b>Candado A</a></li>
+      <li><a href="#paso11"><b>11</b>Veredicto y delta</a></li>
+      <li><a href="#paso12"><b>12</b>Diario y falsables</a></li>
+      <li><a href="#sesgos"><b>·</b>Sesgos cazados</a></li>
+      <li><a href="#lagunas"><b>·</b>Lagunas y fallos</a></li>
+      <li><a href="#datos"><b>·</b>Datos y fuentes</a></li>
+    </ol>
+  </nav>
+  <div class="prog" id="prog"></div>
+</header>
+
+<main id="main">
+
+<section class="hero wide" id="inicio">
+  <div class="hero-grid">
+    <div>
+      <p class="kick">Ultra Tesis de Space Exploration Technologies Corp. (Nasdaq: <strong>SPCX</strong>, en dólares), escrita el 25 de noviembre de 2026 con el método QG de doce pasos. Primer expediente de SpaceX en el archivo. Sin puntaje ni ranking. Precio de referencia: US$124,90, intradía del 25 de noviembre (IBKR, tiempo real). Con <a class="nb" href="#anexo">anexo del 25-nov</a> sobre documentos oficiales y caso optimista (precio entonces: 124,27), y <a class="nb" href="#anexo30">anexo del 30-nov</a> sobre la licencia de la FCC y los bonos de 44 mil M (precio: 132,63, 29-nov).</p>
+      <h1>SpaceX, por las nubes</h1>
+      <p class="lede">Starlink es un negocio extraordinario. Lo que se compra a 124,90 no es Starlink: es un conglomerado que mete el 83% de su capex en un negocio de IA sin foso demostrado, cuyo mayor cliente es un competidor con contrato cancelable a 90 días.</p>
+
+      <div class="verdict">
+        <p class="vs">Veredicto del método</p>
+        <p class="vb">NO · compra 0%</p>
+        <p class="vt">Motivo: <strong>precio fuera de banda</strong> (candado C). El valor central es ≈<strong>US$40</strong> por acción (banda 28 a 58) y el precio está a ≈2× el techo de la banda. Ni el caso muy optimista, corregido a WACC de mercado, llega: da ≈<strong>104 a 110</strong> (<a class="nb" href="#anexo">anexo del 25-nov</a>). El abogado del diablo, en sesión limpia, <strong>modificó</strong> los fundamentos y no el signo: el NO ya no se apoya en el test C-11 (indefinido con 5,5 meses de historial) ni en un ROIC incremental del 2% contaminado por el fondo de comercio de Cursor. Archivo exterior hasta el <strong>25-nov-2027</strong>, con dos reaperturas obligatorias por fundamental: <strong>31-mar-2027</strong> (10-K FY2026) y <strong>30-abr-2027</strong> (ventana de cancelación de Anthropic).</p>
+      </div>
+
+      <p class="hero-note">Para justificar el precio, los ingresos tendrían que crecer <strong>≈42% a 44% al año durante diez años</strong> (de ≈46 mil M en 2026 a ≈1,5 billones en 2036). Hacia 2036 SpaceX tendría que generar más flujo libre que cualquier empresa del mundo hoy.</p>
+      <p class="hero-note"><strong>Anexo del 25-nov:</strong> el potencial oculto existe (núcleo Falcon con ≈60% de margen sin Starship, Starlink autofinanciado, Enterprise &amp; Government +91%), pero el valor ponderado razonable queda en ≈<strong>51</strong> (47 a 52). Veredicto sin cambio. <a href="#anexo">Leer el anexo</a>.</p>
+      <p class="hero-note"><strong>Anexo del 30-nov:</strong> la licencia de la FCC para 1 M de satélites confirma una opción que ya valía cero en el caso base, y los ≈44 mil M en bonos al 7,7% a 8,4% le ponen precio al costo de las GPUs: más o menos lo mismo que rinden. Veredicto sin cambio. <a href="#anexo30">Leer el anexo</a>.</p>
+      <p class="hero-note">No tienes posición. Ya tienes exposición indirecta: <strong>Google posee el 7,2% de la clase A</strong> y GOOGL pesa ≈8% de tu NAV. Comprar SPCX duplicaría una apuesta correlacionada en una cartera ≈83% tecnológica.</p>
+    </div>
+    <div>
+      <div class="live" id="live" aria-live="polite">
+        <p class="lh"><span class="dot"></span><span id="liveSt">Precio en vivo · conectando con IBKR…</span></p>
+        <p class="lp"><span id="liveP">·</span><span class="lc" id="liveC"></span></p>
+        <p class="lz" id="liveZ">Referencia de la tesis: 124,90 USD (intradía del 25-nov-2026).</p>
+        <p class="lm" id="liveM"></p>
+        <button class="btn" id="liveBtn" type="button" hidden>Permitir el precio de IBKR</button>
+      </div>
+      <div id="heroStaff" data-chart="thermo" role="img" aria-label="Termómetro de precio de SpaceX en dólares frente a la banda de valor"></div>
+      <p class="staff-cap">Precio (arcilla) frente a la banda de valor (28 a 58, central ≈40), la zona de compra (20 a 29), el techo alcista explícito del anexo (≈104 a 110, marca oscura), el cierre mínimo desde la OPV (108,27), el precio de la OPV (135) y el cierre máximo (201,80). Con el conector de IBKR activo, la línea de arcilla sigue el precio en vivo y la discontinua marca el de la tesis (124,90). Toca cada marca.</p>
+    </div>
+  </div>
+  <div class="legend-tags" aria-label="Cómo leer las etiquetas">
+    <span><i class="tg h">Hecho</i> documento primario (EDGAR, IBKR)</span>
+    <span><i class="tg i">Inferencia</i> cálculo propio sobre un hecho</span>
+    <span><i class="tg s">Supuesto</i> juicio explícito</span>
+    <span><i class="tg x">Fuente secundaria</i> prensa o agregador</span>
+    <span><i class="tg l">Laguna</i> no pude verificarlo</span>
+  </div>
+</section>
+
+<section class="sec" id="veredicto"><div class="col">
+  <h2>El veredicto en treinta segundos</h2>
+  <p>SpaceX son tres negocios con tres calidades de foso que no se pueden fusionar. El lanzamiento tiene un foso de coste por kilo que hoy pierde dinero por Starship. Starlink tiene el único foso con número: margen operativo de 40,7% en nueve meses y 45,1% en el tercer trimestre. Y el segmento de IA (xAI, X, Cursor y nube de GPUs) no tiene mecanismo de foso que yo pueda nombrar, pero recibe el 83% del capital. <span class="tg h">Hecho</span> (10-Q 3T26, Nota 18)</p>
+  <p>Los números que mandan: capitalización de ≈<strong>1.696 mil M</strong> y EV de ≈1.645 mil M, <strong>28× los ingresos</strong> anualizados del 3T. El valor ponderado de tres escenarios es 28 (WACC 14,5%), 40 (12%) y 58 (10%). El precio solo coincide con el extremo alcista a WACC del 10% (≈126). <span class="tg i">Inferencia</span></p>
+
+  <div class="fig">
+    <h4>Adónde va el capital y de dónde sale el beneficio</h4>
+    <p class="sub">Capex de 9M26 por segmento (48.069 M) frente al resultado operativo del 3T26 por segmento.</p>
+    <div class="stack100" role="img" aria-label="Capex 9M26 por segmento: SI 83%, Connectivity 9%, Space 8%">
+      <span style="width:83.2%;background:var(--clay)">SI 83%</span><span style="width:8.8%;background:var(--moss)">9%</span><span style="width:8%;background:var(--stone)">8%</span>
+    </div>
+    <div class="legend" style="margin-top:.6rem"><span><i style="background:var(--clay)"></i>SI (IA): 39.995 M</span><span><i style="background:var(--moss)"></i>Connectivity (Starlink): 4.242 M</span><span><i style="background:var(--stone)"></i>Space (lanzamiento): ≈3.832 M</span></div>
+    <div class="rows" style="margin-top:1rem">
+      <div class="row"><div class="rl"><span>Connectivity · EBIT 3T26</span><em>+2.367 M (45,1% de margen)</em></div><div class="bar moss"><i style="width:100%"></i></div></div>
+      <div class="row"><div class="rl"><span>SI · EBIT 3T26</span><em>+431 M (5,7% de margen)</em></div><div class="bar b"><i style="width:18.2%"></i></div></div>
+      <div class="row"><div class="rl"><span>Space · EBIT 3T26</span><em>−7 M</em></div><div class="bar"><i style="width:.5%"></i></div></div>
+    </div>
+    <p class="src">Fuente: 10-Q 3T26 (acc. 0001628280-26-066880), Nota 18. Space = total menos los dos segmentos publicados. <span class="tg h">Hecho</span> La paradoja central: el foso real recibe el 9% del capex; el negocio sin foso, el 83%.</p>
+  </div>
+
+  <div class="callout moss">
+    <h4>Lo que sí</h4>
+    <ul>
+      <li><strong>Starlink acelera:</strong> 13,6 M de suscriptores (+89%), más de 11.100 satélites, 174 mercados, y margen operativo de 37,7% en el 1S26 a 45,1% en el 3T26 aun con el ARPU cayendo de 83 a 69 USD. La escala domina a la dilución de precio. <span class="tg h">Hecho</span></li>
+      <li><strong>Balance sin riesgo de solvencia:</strong> caja y valores de 89.855 M frente a 38.844 M de deuda y arrendamientos; caja neta ≈51 mil M. <span class="tg h">Hecho</span></li>
+      <li><strong>Backlog de 62.959 M</strong> e ingresos +161% interanual en el 3T26 (14.575 M). <span class="tg h">Hecho</span></li>
+    </ul>
+  </div>
+  <div class="callout">
+    <h4>Lo que frena</h4>
+    <ul>
+      <li><strong>Quema de caja:</strong> FCF de −34.972 M en 9M26 (CFO 13.097 menos capex 48.069), tras −5.387 en 2024 y −13.952 en 2025. <span class="tg h">Hecho</span></li>
+      <li><strong>Un cliente-competidor cancelable:</strong> el cliente B (Anthropic, con dos fuentes primarias independientes) es el 34,5% de los ingresos del 3T26, con contratos de ≈3,1 mil M al mes cancelables con 90 días de preaviso desde ene/mar-2027. <span class="tg h">Hecho</span> <span class="tg i">Inferencia</span> (identidad)</li>
+      <li><strong>Beneficio del trimestre inflado:</strong> los 4.404 M de beneficio neto incluyen 1.025 M de otros ingresos (+561 M de revalorizar The Boring Co., de Musk) y 390 M de beneficio fiscal. En nueve meses, pérdida neta de −413 M. <span class="tg h">Hecho</span></li>
+      <li><strong>Control y remuneración:</strong> Musk tiene ≈82,4% del voto (pro forma de la OPV) y sus incentivos se ligan a hitos de capitalización de 0,5 a 7,5 billones, no a ROIC ni a FCF. <span class="tg h">Hecho</span></li>
+    </ul>
+  </div>
+  <div class="callout sky">
+    <h4>Qué cambiaría mi respuesta</h4>
+    <ul>
+      <li><strong>Reabrir antes del archivo:</strong> en el 10-K FY2026 o un 8-K antes del 31-mar-2027, (a) Anthropic no cancelable hasta 2029 o más, o un cliente nuevo de SI del 10% con contrato de 3 años o más; (b) margen de SI del 4T26 de 15% o más; (c) margen de Connectivity del 4T26 de 46% o más. Las tres juntas obligan a re-ejecutar el Paso 9; según el <a href="#anexo">anexo</a>, el central podría pasar a ≈50 y 124 seguiría a ≈2,5× el valor.</li>
+      <li><strong>Alerta de precio:</strong> un cierre de 58 o menos reabre los Pasos 5 y 9.</li>
+      <li><strong>Comprar:</strong> exigiría precio en zona (20 a 29), tesis nueva, candado A otra vez en sesión limpia y B4 abierto. Hoy B4 está cerrado.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="sec" id="anexo30"><div class="col">
+  <span class="sn">Anexo · 30-nov-2026</span>
+  <h2>Anexo 30-nov: licencia de la FCC y bonos de 44 mil M</h2>
+  <p class="lede">Dos noticias de la semana: la FCC aprobó hasta un millón de satélites de cómputo «Starmind», y Apollo y Goldman colocaron ≈44 mil M en bonos para comprar GPUs para SpaceX. La primera confirma una opción que ya estaba en la tesis. La segunda le pone precio a un costo. <strong>Ninguna mueve la banda.</strong></p>
+
+  <div class="verdict">
+    <p class="vs">Veredicto tras el anexo del 30-nov</p>
+    <p class="vb">NO por precio · sin cambio</p>
+    <p class="vt">Precio de 132,63 (IBKR, 29-nov-2026, +4,07% en el día): ≈2,3× el techo de la banda (58) y por encima del caso muy optimista corregido (≈104 a 110). Banda de 28 a 58, central ≈40, zona de 20 a 29 y ponderado ≈51: todo igual. Compra 0% del NAV, también vía ETP apalancados.</p>
+  </div>
+
+  <h3>1. FCC: un millón de satélites «Starmind» (25-nov-2026)</h3>
+  <ul class="clean">
+    <li><strong>Lo que se aprobó.</strong> Aprobación <strong>condicional</strong> para desplegar hasta 1 M de satélites de cómputo de IA alimentados por energía solar y conectados por láser con Starlink, pese a las objeciones de Amazon, Viasat y la American Astronomical Society. <span class="tg x">Fuente secundaria</span> (CNBC, TechCrunch, CBS). La orden de la FCC (DA 26-113A1) existe, pero no la leí en esta sesión. <span class="tg l">Laguna</span></li>
+    <li><strong>Plazos de la licencia:</strong> empezar a desplegar antes de nov-2033, el 10% antes de 2035 y la mitad antes de nov-2038; según Reuters, que cita al WSJ, la constelación completa antes de 2040. <span class="tg x">Fuente secundaria</span></li>
+    <li><strong>Lo que quedó pendiente:</strong> la operación por encima de 600 km, hasta que SpaceX entregue su plan de residuos, y la exención a la regla de desorbitar en 5 años. <span class="tg x">Fuente secundaria</span></li>
+    <li><strong>Lectura.</strong> Un permiso es condición necesaria, no suficiente. La restricción que manda sigue siendo física y económica, no regulatoria: ≈1 M de toneladas a órbita al año frente a 2.213 t en 2025 (apartado a del anexo del 25-nov), más la disipación de calor en el vacío. La IA orbital sigue en <strong>cero en el caso base</strong> y en ≈12 USD de opcionalidad en el muy optimista, que ya la contaba con permiso concedido. <span class="tg i">Inferencia</span> En el Paso 3, el riesgo regulatorio baja un escalón; el foso no cambia.</li>
+    <li><strong>«Kardashev II»</strong> es una frase del propio documento que SpaceX presentó a la FCC. Es narrativa del management, de la misma familia que el TAM de 28,5 billones del folleto: no es un dato. <span class="tg i">Inferencia</span></li>
+  </ul>
+
+  <h3>2. Los 44 mil M de Apollo y Goldman (20-nov-2026)</h3>
+  <ul class="clean">
+    <li><strong>El dato:</strong> Apollo y Goldman colocaron ≈44 mil M en bonos senior y subordinados para comprar GPUs Nvidia Vera Rubin y equipo para SpaceX, con entregas en el 1S27. Los bonos rinden del 7,66% al 8,36%, vencen en 2031 y 2033, y la emisión se amplió por exceso de demanda. Compromisos ancla: BlackRock, Goldman Sachs Asset Management y KKR. <span class="tg x">Fuente secundaria</span> (Quartz, DCD, TechRadar)</li>
+    <li><strong>No es deuda nueva encima de la que ya estaba.</strong> Muy probablemente es la financiación del mismo arrendamiento marco de ≈40 mil M con la entidad de Apollo (8-K del 26-oct, ya en el Paso 2): mismas partes, Goldman como estructurador, misma estructura de compra y arrendamiento, y mismo arranque en el 1S27. El salto de 40 a 44 lo explicaría la ampliación. <span class="tg i">Inferencia</span> No hay 8-K de cierre que lo confirme. <span class="tg l">Laguna</span> Si es el mismo vehículo, la «deuda bruta de 2027 de más de 80 mil M» del Paso 2 sube unos 4 mil M, no 44.</li>
+    <li><strong>Lo que sí es nuevo: el costo.</strong> Esos bonos marcan el costo de financiar las GPUs en <strong>≈7,7% a 8,4%</strong>. La tesis estimó que SI rinde un retorno incremental del 3,5% al 8,6% <em>antes de impuestos</em> (apartado c del anexo del 25-nov). El diferencial entre lo que rinde la GPU y lo que cuesta financiarla queda <strong>en torno a cero o negativo</strong>. Todo descansa en un cliente que puede cancelar con 90 días de preaviso desde ene/mar-2027. <span class="tg i">Inferencia</span> sobre hechos. Endurece el pre-mortem del Paso 8 («GPUs arrendadas a cinco años frente a un precio por hora que cae»); no lo suaviza.</li>
+    <li><strong>Las GPUs se quedan en la Tierra.</strong> Según el Financial Times, citado por terceros, los prestamistas quisieron prohibir que el colateral saliera de la Tierra, porque un activo en órbita no se puede embargar. SpaceX respondió que esos chips van a centros de datos terrestres. <span class="tg x">Fuente secundaria</span>; el artículo del FT no lo leí. <span class="tg l">Laguna</span> Lectura: ni el propio SpaceX pone su hardware financiado en órbita en este horizonte. Es coherente con dejar la IA orbital en cero en el caso base.</li>
+  </ul>
+
+  <div class="callout">
+    <h4>Sesgo que esta noticia activa</h4>
+    <p>«Un millón de satélites» suena a un hecho nuevo sobre el valor. Es un hecho regulatorio sobre una opción que empieza a desplegarse en siete años o más. Si después de leerlo dan ganas de mover la banda, eso es FOMO por narrativa: ningún número de la suma de partes cambia por un permiso. El precio de hoy (132,63) tampoco es margen de seguridad por estar bajo la OPV (135); eso es anclaje.</p>
+  </div>
+
+  <div class="callout sky">
+    <h4>Qué miraré, sin cambiar las fechas de reapertura</h4>
+    <ul>
+      <li><strong>8-K de cierre del arrendamiento marco de Apollo</strong> (previsto antes de fin de 2026): monto, tasa implícita y plazo. Si la tasa implícita supera el 8% y el plazo pasa de cinco años, se incorpora al KO-3 ex-Cursor del 31-mar-2027 como costo de capital marginal de SI.</li>
+      <li><strong>Texto de la orden de la FCC (DA 26-113A1):</strong> confirmar los hitos 2033/2035/2038 con fuente primaria. No sostiene el veredicto; se lee en la reapertura del 31-mar-2027.</li>
+      <li><strong>Sin cambios:</strong> reaperturas obligatorias el 31-mar-2027 y el 30-abr-2027, alerta en cierres de 58 o menos y caducidad el 25-nov-2027. Desde hoy están registradas en gates.md.</li>
+    </ul>
+  </div>
+
+  <p class="small"><strong>Fuentes del anexo del 30-nov:</strong> <a href="https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html">CNBC, 25-nov</a> · <a href="https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/">TechCrunch, 25-nov</a> · <a href="https://www.newsweek.com/fcc-approves-1-million-spacex-satellites-as-china-ai-race-heats-up-12769380">Newsweek</a> · <a href="https://docs.fcc.gov/public/attachments/DA-26-113A1.pdf">FCC DA 26-113A1</a> (no leída) · <a href="https://www.apollo.com/insights-news/pressreleases/2026/10/spacex-secures--40-billion-in-the-largest-gpu-financing-ever">Apollo, 26-oct</a> · <a href="https://qz.com/apollo-goldman-sachs-price-44-billion-spacex-chip-debt-112126">Quartz, 20-nov</a> · <a href="https://www.datacenterdynamics.com/en/news/apollo-and-goldman-sachs-lead-44bn-spacex-gpu-financing-deal/">DCD</a> · <a href="https://mlq.ai/news/spacexs-44-billion-nvidia-chip-financing-prices-but-lenders-worry-the-collateral-could-end-up-in-orbit/">MLQ (referencia al FT)</a>. Precio: IBKR, SPCX 132,63 USD, 29-nov-2026 (máximo de 52 semanas 225,64 intradía; rango de 13 semanas 112,93 a 176,42). No corrieron verificador ni abogado del diablo: el anexo no propone ninguna compra ni mueve ninguna cifra que sostenga el veredicto.</p>
+</div></section>
+
+<section class="sec" id="anexo"><div class="col">
+  <span class="sn">Anexo · 25-nov-2026</span>
+  <h2>Anexo 25-nov: documentos oficiales, potencial oculto y caso optimista</h2>
+  <p class="lede">Releí los documentos oficiales (424B4, los dos 10-Q, los 8-K y el 424B4 de Anthropic) buscando lo que el entusiasmo no ve, y monté una suma de partes optimista y muy optimista por unidad. El potencial oculto existe y es mayor de lo que cuantificó la tesis. <strong>El signo no cambia.</strong></p>
+
+  <div class="verdict">
+    <p class="vs">Veredicto tras el anexo</p>
+    <p class="vb">NO por precio · sin cambio</p>
+    <p class="vt">Compra 0% del NAV, también vía ETP apalancados. A WACC de mercado (12%), ni el caso muy optimista corregido por el abogado del diablo llega a 125: da <strong>≈104 a 110</strong>. Para pagar 124,27 (IBKR, 25-nov) hay que creer en un escenario mejor que el mejor que soy capaz de construir con números.</p>
+  </div>
+
+  <div class="outs g2">
+    <div class="out"><p class="ol">Valor central</p><p class="ov">≈40 USD · se mantiene</p><p class="od">La dilución potencial podría bajarlo a ≈36 a 37. <span class="tg i">Inferencia</span> degradada, pendiente de que la recalcule el motor; no se ajusta a mano.</p></div>
+    <div class="out"><p class="ol">Zona de compra</p><p class="ov">20 a 29 USD · se mantiene</p><p class="od">Con datos degradados no se mueve. La banda de valor sigue en 28 a 58.</p></div>
+    <div class="out act"><p class="ol">Techo alcista explícito</p><p class="ov">≈104 a 110 USD</p><p class="od">Antes, ≈55 a 60. Es el caso muy optimista a WACC 12% tras la corrección del abogado del diablo (129 publicado → ≈108). <span class="tg i">Inferencia</span></p></div>
+    <div class="out act"><p class="ol">Valor ponderado razonable</p><p class="ov">≈51 USD (47 a 52)</p><p class="od">15% muy optimista (≈108), 25% optimista (65), 40% base (40), 20% bajista (15). Antes de la corrección, ≈55 a 61. Es ≈59% menos que el precio. <span class="tg s">Supuesto</span> en los pesos.</p></div>
+  </div>
+
+  <div class="callout sky">
+    <h4>Conflicto de interés declarado</h4>
+    <p>Este análisis lo escribe Claude, un modelo de Anthropic. El cliente B de SpaceX, el 34,5% de sus ingresos del 3T26, es Anthropic por inferencia fuerte: el 10-Q no lo nombra, pero el 424B4 de Anthropic describe los acuerdos con SpaceXAI. <span class="tg i">Inferencia</span> Lee con eso en mente todo lo que toca a Anthropic: renovación, cancelación a 90 días y poder de negociación. Solo uso documentos públicos; no tengo ni uso información interna de Anthropic.</p>
+  </div>
+
+  <p class="small">En este anexo: <a href="#anexo-a">a. Lo que el mercado podría no estar viendo</a> · <a href="#anexo-b">b. Sinergias reales frente a narrativa</a> · <a href="#anexo-c">c. Suma de partes por unidad</a> · <a href="#anexo-d">d. La analogía con Tesla</a> · <a href="#anexo-e">e. Gobierno y riesgos</a> · <a href="#anexo-f">f. Qué haría falta creer y qué datos reabrirían el caso</a></p>
+
+  <h3 id="anexo-a">a. Lo que el mercado podría no estar viendo</h3>
+  <ul class="clean">
+    <li><strong>Un núcleo Falcon muy rentable detrás de Starship.</strong> El segmento Space publica un EBIT de −1.211 M en 9M26. Sin la I+D (3.231 M, sobre todo Starship), gana 2.020 M: un margen del ≈60%, unos 2,3 a 2,7 mil M de EBIT al año. <span class="tg i">Inferencia</span> Es una cota superior: la I+D también incluye ingeniería de Falcon, y el 2T26 da un 55%. Los boosters están demostrados para 40 vuelos y se amortizan a 25, así que la contabilidad es conservadora. <span class="tg h">Hecho</span> (424B4, p. 182)</li>
+    <li><strong>Starlink se autofinancia.</strong> EBIT + D&amp;A − capex de Connectivity: +3.543 M en 9M26. <span class="tg i">Inferencia</span> sobre hechos. Cada satélite capitalizado cuesta ≈1,33 M USD con el lanzamiento incluido (cifra estable en tres fechas), factura ≈2 M al año y recupera su coste en ≈1 año de EBITDA. Pero se amortiza en 3 a 5 años: entre el 52% y el 65% del capex es reposición, así que los owner earnings de Starlink se parecen al EBIT, no al EBITDA. <span class="tg i">Inferencia</span></li>
+    <li><strong>Enterprise &amp; Government crece más que consumo:</strong> 2.127 M en el 3T26, +91% interanual, ya el 40,5% del segmento, empujado sobre todo por la aviación (más de 3.800 aviones). <span class="tg h">Hecho</span> Los planes Business cuentan en los 13,6 M de suscriptores; solo quedan fuera los contratos gestionados.</li>
+    <li><strong>Cursor:</strong> 608 M de ingresos en 47 días (≈4,7 mil M anualizados) y una valoración implícita de 60 mil M. <span class="tg h">Hecho</span> (10-Q) Es la única pieza de SI con posible cautividad de cliente, pero el filing no da datos de retención. <span class="tg i">Inferencia</span></li>
+    <li><strong>Direct-to-cell:</strong> 7,4 M de dispositivos al mes, ≈650 satélites V1 y ≈30 operadoras. <span class="tg h">Hecho</span> (424B4) Su valor de 50 a 150 mil M es <span class="tg s">Supuesto</span>, y el servicio Gen2 no factura antes de finales de 2027.</li>
+    <li><strong>Float de anticipos:</strong> el ingreso diferido pasó de 12.116 a 17.520 M. <span class="tg h">Hecho</span></li>
+  </ul>
+  <div class="callout">
+    <h4>Lo que no es potencial oculto</h4>
+    <ul>
+      <li><strong>Backlog:</strong> 62.959 M, el doble, pero el tramo a más de 12 meses solo pasa de ≈19,3 a ≈20,8 mil M y la cola a más de 3 años baja de ≈4,26 a ≈3,78 mil M (≈6% del total). La visibilidad es corta. <span class="tg h">Hecho</span></li>
+      <li><strong>IA orbital:</strong> haría falta ≈1 M de toneladas a órbita al año, frente a 2.213 t en 2025 (≈452 veces más). El folleto admite que nadie lo ha operado nunca. <span class="tg h">Hecho</span> Vale cero en el caso base.</li>
+      <li><strong>V3:</strong> no aparece ni una vez en los dos 10-Q, y los lanzamientos Falcon internos caen de 33 a 27 y a 21 por trimestre. <span class="tg h">Hecho</span></li>
+    </ul>
+  </div>
+  <div class="scroll w2"><table class="stack tight">
+    <thead><tr><th>Segmento (9M26, M USD)</th><th class="n">Ingresos</th><th class="n">EBIT (margen)</th><th class="n">EBIT + D&amp;A − capex</th><th class="n">Capex</th><th style="min-width:16rem">Lectura</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Segmento">Space</td><td class="n" data-l="Ingresos">3.348</td><td class="n" data-l="EBIT (margen)">−1.211</td><td class="n" data-l="EBIT + D&amp;A − capex">−4.534</td><td class="n" data-l="Capex">3.832</td><td data-l="Lectura">Falcon sin I+D: +2.020 (60%, cota superior). Starship es una opción que cuesta ≈4,3 mil M al año.</td></tr>
+      <tr class="hi"><td data-l="Segmento">Connectivity</td><td class="n" data-l="Ingresos">12.796</td><td class="n" data-l="EBIT (margen)">5.211 (40,7%)</td><td class="n" data-l="EBIT + D&amp;A − capex">+3.543</td><td class="n" data-l="Capex">4.242</td><td data-l="Lectura">≈45% antes de impuestos sobre el capex acumulado; ≈11,3% con el espectro a mercado. Margen normalizado del 38% al 42% (el 45,1% del 3T es un solo trimestre).</td></tr>
+      <tr><td data-l="Segmento">SI</td><td class="n" data-l="Ingresos">10.939</td><td class="n" data-l="EBIT (margen)">−3.295</td><td class="n" data-l="EBIT + D&amp;A − capex">−37.439</td><td class="n" data-l="Capex">39.995</td><td data-l="Lectura">EBIT del 3T: 431 (≈1.831 sin partidas de adquisición, 24%). Retorno incremental del 3,5% al 8,6% antes de impuestos, sesgado a la baja.</td></tr>
+      <tr><td data-l="Segmento"><strong>Total</strong></td><td class="n" data-l="Ingresos">27.083</td><td class="n" data-l="EBIT (margen)">705</td><td class="n" data-l="EBIT + D&amp;A − capex">·</td><td class="n" data-l="Capex">48.069</td><td data-l="Lectura">FCF publicado: −34.972.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">10-Q 3T26, Nota 18; 424B4, Nota 19. Las cifras son <span class="tg h">Hecho</span>; las ratios, <span class="tg i">Inferencia</span>. SpaceX no publica activos por segmento: todo retorno por segmento es una aproximación propia.</p>
+
+  <h3 id="anexo-b">b. Sinergias reales frente a narrativa</h3>
+  <div class="twin">
+    <div class="machine ma">
+      <h3>Reales y medibles</h3>
+      <p><strong>Lanzamiento → Starlink.</strong> 81 de los 110 Falcon de 9M26 fueron internos y se capitalizaron a coste, sin ingreso entre segmentos. <span class="tg h">Hecho</span> (10-Q, p. 40) A precio de cliente serían ≈5,9 mil M, una cota superior bruta. Este es el foso de verdad. Sumar los EBIT de los segmentos no cuenta nada dos veces; el error sería aplicar a Starlink el múltiplo de un comparable independiente.</p>
+      <p><strong>Crédito.</strong> 17,46 mil M de deuda de X y xAI (9,5% a 12,5%) refinanciados con bonos de 25 mil M al 5,855%: ahorro de ≈0,8 mil M al año antes de impuestos, tras 1.164 M de penalizaciones. <span class="tg i">Inferencia</span> sobre hechos</p>
+    </div>
+    <div class="machine mis">
+      <h3>Narrativa (valor cero)</h3>
+      <p><strong>«Starlink financia la IA» es falso:</strong> su caja cubre ≈9% del agujero de SI en 9M26 (+3,5 frente a −37,4 mil M). Lo pagan la OPV, los bonos y los arrendamientos. <span class="tg i">Inferencia</span></p>
+      <p><strong>Grok y el cómputo funcionan al revés:</strong> ≈2/3 de los ingresos de SI vienen del cliente B. <strong>Terafab y Macrohard:</strong> ni términos financieros ni propiedad intelectual cerrados. <span class="tg h">Hecho</span> <strong>Tesla:</strong> el flujo va en una dirección (480 M de Megapacks en 9M26 a precio de lista). <strong>Cursor:</strong> la empresa dice que es «impracticable» aislar su efecto; coste económico ≈65,9 mil M y pérdida pro forma de 9M26 de −7.273 M frente a −413 M publicados. <span class="tg h">Hecho</span></p>
+    </div>
+  </div>
+
+  <h3 id="anexo-c">c. Suma de partes por unidad (USD por acción)</h3>
+  <div class="scroll w2"><table class="tight">
+    <thead><tr><th style="min-width:11rem">Unidad</th><th class="n">Optimista<br>12%</th><th class="n">Optimista<br>Starlink 10%</th><th class="n">Muy optimista<br>10%</th><th class="n">Muy optimista<br>12%, publicado</th><th class="n">Muy optimista<br>12%, corregido</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Unidad">Starlink / Connectivity</td><td class="n" data-l="Optimista 12%">21,2</td><td class="n" data-l="Optimista, Starlink 10%">31,1</td><td class="n" data-l="Muy optimista 10%">62,9</td><td class="n" data-l="Muy optimista 12%, publicado">41,4</td><td class="n" data-l="Muy optimista 12%, corregido">41,4</td></tr>
+      <tr><td data-l="Unidad">Space + Starship + defensa</td><td class="n" data-l="Optimista 12%">5,8</td><td class="n" data-l="Optimista, Starlink 10%">5,8</td><td class="n" data-l="Muy optimista 10%">25,4</td><td class="n" data-l="Muy optimista 12%, publicado">15,9</td><td class="n" data-l="Muy optimista 12%, corregido">15,9</td></tr>
+      <tr class="hi"><td data-l="Unidad">SI (IA, xAI, cómputo)</td><td class="n" data-l="Optimista 12%">32,8</td><td class="n" data-l="Optimista, Starlink 10%">32,8</td><td class="n" data-l="Muy optimista 10%">70,3</td><td class="n" data-l="Muy optimista 12%, publicado">70,3</td><td class="n" data-l="Muy optimista 12%, corregido">≈45,7</td></tr>
+      <tr><td data-l="Unidad">Opcionalidad (órbita, punto a punto, Marte)</td><td class="n" data-l="Optimista 12%">4,6</td><td class="n" data-l="Optimista, Starlink 10%">4,6</td><td class="n" data-l="Muy optimista 10%">25,8</td><td class="n" data-l="Muy optimista 12%, publicado">≈12,2</td><td class="n" data-l="Muy optimista 12%, corregido">≈12,2</td></tr>
+      <tr><td data-l="Unidad">Caja neta (51 mil M)</td><td class="n" data-l="Optimista 12%">3,8</td><td class="n" data-l="Optimista, Starlink 10%">3,8</td><td class="n" data-l="Muy optimista 10%">3,8</td><td class="n" data-l="Muy optimista 12%, publicado">3,8</td><td class="n" data-l="Muy optimista 12%, corregido">3,8</td></tr>
+      <tr><td data-l="Unidad">− Doble conteo de Starshield y defensa</td><td class="n" data-l="Optimista 12%">−1,2</td><td class="n" data-l="Optimista, Starlink 10%">−1,2</td><td class="n" data-l="Muy optimista 10%">−5,3</td><td class="n" data-l="Muy optimista 12%, publicado">−3,3</td><td class="n" data-l="Muy optimista 12%, corregido">−3,3</td></tr>
+      <tr><td data-l="Unidad">− Doble conteo de los centros de datos orbitales</td><td class="n" data-l="Optimista 12%">−1,8</td><td class="n" data-l="Optimista, Starlink 10%">−1,8</td><td class="n" data-l="Muy optimista 10%">−11,0</td><td class="n" data-l="Muy optimista 12%, publicado">−11,0</td><td class="n" data-l="Muy optimista 12%, corregido">≈−7</td></tr>
+      <tr class="hi"><td data-l="Unidad"><strong>Total por acción</strong></td><td class="n" data-l="Optimista 12%"><strong>≈65</strong></td><td class="n" data-l="Optimista, Starlink 10%"><strong>≈75</strong></td><td class="n" data-l="Muy optimista 10%"><strong>≈172</strong></td><td class="n" data-l="Muy optimista 12%, publicado"><strong>≈129</strong></td><td class="n" data-l="Muy optimista 12%, corregido"><strong>≈108 (104 a 110)</strong></td></tr>
+      <tr><td data-l="Unidad">Frente a 125 USD</td><td class="n" data-l="Optimista 12%">−48%</td><td class="n" data-l="Optimista, Starlink 10%">−40%</td><td class="n" data-l="Muy optimista 10%">+37%</td><td class="n" data-l="Muy optimista 12%, publicado">+3%</td><td class="n" data-l="Muy optimista 12%, corregido">≈−14%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Modelo propio de esta sesión, sobre 13.581 M de acciones básicas <span class="tg h">Hecho</span> (10-Q); con la dilución potencial del apartado e, todo baja ≈7% a 9%. Los totales y la columna corregida son <span class="tg i">Inferencia</span>; los supuestos de cada unidad, <span class="tg s">Supuesto</span>. Starshield y Golden Dome aparecen en Starlink y en la defensa de Space, por eso se restan una vez; no está verificado en qué segmento reconoce SpaceX los ingresos de Starshield <span class="tg l">Laguna</span>. La opción orbital que ya va dentro de SI se cuenta una sola vez. La columna del 10% usa el suelo de la banda medida (10,1% a 14,6%): sirve como sensibilidad, pero el candado B fija como central el 12,1% de mercado. <strong>La columna que vale es la del 12%.</strong></p>
+
+  <div class="callout">
+    <h4>Por qué ni el muy optimista llega a 125 a WACC de mercado</h4>
+    <p>La revaloración publicó ≈129 a WACC 12%, casi el precio. El abogado del diablo, en sesión limpia, encontró el error: <strong>SI valía 70,3 tanto al 10% como al 12%</strong>, y un mismo número en dos columnas con tasas distintas obliga a que una esté mal. Descontado al 12% como Starlink y Space (≈0,65×), SI baja a ≈46 (−24,6); la resta por doble conteo orbital también encoge, de −11 a ≈−7 (+4). Resultado: <strong>≈105 a 110</strong>. <span class="tg i">Inferencia</span> El modelo de SI no quedó guardado, así que la cifra exacta está por confirmar; lo que no puede quedar es el 129.</p>
+    <p>El techo alcista explícito queda en <strong>≈104 a 110</strong> (104 es la suma generosa de la lectura de documentos; 105 a 110, el muy optimista corregido). A 124,27, el precio está por encima del mejor escenario que sé construir. La banda de valor <strong>no</strong> se mueve a 65: esa subida no tiene ningún hecho primario nuevo detrás, solo la petición de ser optimista.</p>
+  </div>
+
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Probabilidad del muy optimista necesaria para justificar 125 USD</th><th class="n">M = 172 (WACC 10%)</th><th class="n">M = 129 (12%, publicado)</th><th class="n">M ≈ 108 (12%, corregido)</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Reparto del resto">Resto 100% base (≈40)</td><td class="n" data-l="M = 172">65%</td><td class="n" data-l="M = 129">95%</td><td class="n" data-l="M ≈ 108">Imposible (&gt;100%)</td></tr>
+      <tr><td data-l="Reparto del resto">Base y bajista (≈15) 2:1</td><td class="n" data-l="M = 172">67%</td><td class="n" data-l="M = 129">96%</td><td class="n" data-l="M ≈ 108">Imposible</td></tr>
+      <tr><td data-l="Reparto del resto">Base y bajista 1:1</td><td class="n" data-l="M = 172">68%</td><td class="n" data-l="M = 129">96%</td><td class="n" data-l="M ≈ 108">Imposible</td></tr>
+    </tbody>
+  </table></div>
+  <p>Que las cuatro unidades salgan muy optimistas a la vez tiene una probabilidad conjunta generosa del 10% al 15%, aunque estén correlacionadas (Starship habilita Starlink V3, el lanzamiento y la órbita). <span class="tg s">Supuesto</span> Con el muy optimista corregido, ni con certeza absoluta se llega a 125.</p>
+  <p><strong>Valor ponderado razonable, recalculado:</strong> 15% × 108 + 25% × 65 + 40% × 40 + 20% × 15 = <strong>≈51 USD</strong>. Si SI se valora con un 50% de probabilidad de renovación, el optimista baja a ≈48 y el ponderado a ≈47. Rango: <strong>≈47 a 52</strong>, frente a los ≈55 a 61 de antes de la corrección. Si se añade una cola derecha (5% a ≈250), sube a ≈58 a 62: sigue a la mitad del precio. <span class="tg i">Inferencia</span> con pesos <span class="tg s">Supuesto</span></p>
+
+  <div class="fig">
+    <h4>De qué está hecho el precio (125 USD)</h4>
+    <p class="sub">Tramos por acción, con el muy optimista corregido (≈108) a WACC 12%.</p>
+    <div class="rows">
+      <div class="row"><div class="rl"><span>Caja neta</span><em>3,8 · 3%</em></div><div class="bar moss"><i style="width:3%"></i></div></div>
+      <div class="row"><div class="rl"><span>Negocio en el caso base</span><em>≈36 · 29%</em></div><div class="bar moss"><i style="width:29%"></i></div></div>
+      <div class="row"><div class="rl"><span>Del base al optimista</span><em>≈25 · 20%</em></div><div class="bar sky"><i style="width:20%"></i></div></div>
+      <div class="row"><div class="rl"><span>Del optimista al muy optimista: escalado de Starlink, SI y lanzamiento</span><em>≈31 · 25%</em></div><div class="bar sky"><i style="width:25%"></i></div></div>
+      <div class="row"><div class="rl"><span>Opcionalidad pura: órbita, punto a punto, Marte</span><em>≈12 · 10%</em></div><div class="bar"><i style="width:10%"></i></div></div>
+      <div class="row"><div class="rl"><span>Por encima del muy optimista corregido</span><em>≈17 · 14%</em></div><div class="bar b"><i style="width:14%"></i></div></div>
+    </div>
+    <p class="src">Recalculado sobre los tramos de la revaloración (que daba 52 al escalado y −4 por encima del muy optimista con el 129 publicado). Suma con redondeo. <span class="tg i">Inferencia</span> El 68% del precio (≈85 USD) está por encima del caso base; ≈17 USD no los sostiene ningún escenario modelado. El precio no descansa en Marte: descansa en que SI y Starlink escalen al máximo.</p>
+  </div>
+
+  <h3 id="anexo-d">d. La analogía con Tesla: se sostiene en el negocio, falla en el precio de entrada</h3>
+  <p>Felipe acierta en el negocio: Starlink, con un margen operativo del 45% sobre 5,2 mil M al trimestre <span class="tg h">Hecho</span> (10-Q), es mejor que la Tesla de 2013, y los escépticos ya se equivocaron con Musk en lanzadores y en coches. Lo que hizo legendaria a Tesla fue la asimetría de comprar algo pequeño y barato. A 1,7 billones esa asimetría no existe.</p>
+  <div class="scroll w2"><table class="stack tight">
+    <thead><tr><th>Punto de entrada</th><th class="n">Capitalización</th><th class="n">Ingresos del año</th><th class="n">EV/ventas</th><th>Qué vino después</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Punto">Tesla, cierre de 2012</td><td class="n" data-l="Capitalización">≈3,9 mil M</td><td class="n" data-l="Ingresos">413 M</td><td class="n" data-l="EV/ventas">≈9×</td><td data-l="Qué vino después">×169 hasta hoy</td></tr>
+      <tr><td data-l="Punto">Tesla, mínimo del 3-jun-2019</td><td class="n" data-l="Capitalización">≈32 mil M</td><td class="n" data-l="Ingresos">24,6 mil M</td><td class="n" data-l="EV/ventas">≈1,6×</td><td data-l="Qué vino después">×32 (≈59% al año)</td></tr>
+      <tr><td data-l="Punto">Tesla, pico del 4-nov-2021</td><td class="n" data-l="Capitalización">≈1,23 billones</td><td class="n" data-l="Ingresos">53,8 mil M</td><td class="n" data-l="EV/ventas">≈23×</td><td data-l="Qué vino después">−7% en 5 años, con los ingresos +76% y el beneficio −31%</td></tr>
+      <tr class="hi"><td data-l="Punto"><strong>SpaceX hoy</strong></td><td class="n" data-l="Capitalización"><strong>≈1,69 billones</strong></td><td class="n" data-l="Ingresos">≈58 mil M (3T26 anualizado)</td><td class="n" data-l="EV/ventas"><strong>≈28×</strong></td><td data-l="Qué vino después">EV/EBIT de segmentos ≈147×; FCF de 9M26 −35 mil M</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Tesla: ingresos y beneficios de sus 10-K, citados de memoria y no reverificados hoy; capitalizaciones como precio × acciones, ajustadas por los splits de 2020 y 2022; TSLA a 381,88 en IBKR. <span class="tg i">Inferencia</span> <span class="tg x">Fuente secundaria</span> Deben pasar por el verificador antes de sostener cualquier veredicto de compra. SpaceX: 10-Q 3T26 e IBKR. <span class="tg h">Hecho</span></p>
+  <p>SpaceX hoy se parece a la Tesla de 2021, no a la de 2012: quien compró ahí vio crecer el negocio y sigue en pérdidas cinco años después, porque el múltiplo de entrada ya descontaba la década. Repetir el ×32 de Tesla desde 2019 exigiría que SpaceX valiera ≈54 billones; un ×10, ≈17 billones, unas 3 a 4 veces la mayor empresa del mundo hoy. <span class="tg i">Inferencia</span> El paralelo más cercano es <strong>Microsoft en dic-1999</strong>: un negocio extraordinario con un múltiplo absurdo, que tardó casi 17 años en recuperar el precio mientras sus ingresos se multiplicaban por ≈3,7. <span class="tg x">Fuente secundaria</span></p>
+
+  <h3 id="anexo-e">e. Gobierno y riesgos que el entusiasmo tapa</h3>
+  <ul class="clean">
+    <li><strong>Control del 82% al 86% del voto.</strong> Musk tenía el 82,3% en la OPV (con el greenshoe entero) y ≈86% estimado al 15-oct <span class="tg i">Inferencia</span>. ≈21% del voto total sale de 1.302 M de acciones clase B que aún no ha ganado. La clase B elige al 51% del consejo y es la única que puede destituirlo. <span class="tg h">Hecho</span></li>
+    <li><strong>Premios de Musk:</strong> ≈118 a 125 mil M de gasto latente como cota (colonia en Marte de al menos 1 M de habitantes; 100 TW de cómputo fuera de la Tierra). Si las condiciones pasan a probables, el gasto se repartiría en el tiempo. Ninguna métrica de ROIC ni de FCF. <span class="tg h">Hecho</span> (424B4)</li>
+    <li><strong>Dilución potencial de 1,0 a 1,3 mil M de acciones</strong>: EchoStar 261,8 M, opciones de Musk 350 M a 8,40 USD, planes y premios de las compras. Degradado <span class="tg i">Inferencia</span>. Es lo que podría bajar el central a ≈36 a 37.</li>
+    <li><strong>SBC del 16% de los ingresos:</strong> 2.363 M en el 3T26 (16,2%); sin las compras, ×3,3 interanual. Quedan ≈22,2 mil M de SBC de Cursor por imputar. <span class="tg h">Hecho</span></li>
+    <li><strong>Estatutos:</strong> hace falta el 3% del capital (≈51 mil M) para una acción derivada; renuncia a las class actions «to the fullest extent permitted by law» y al jurado; arbitraje para las «Other Disputes» y foro exclusivo en el Texas Business Court. No hay seguro de persona clave sobre Musk. <span class="tg h">Hecho</span></li>
+    <li><strong>Conflictos:</strong> comité especial para una combinación con Tesla, que además necesita el aprobado del accionista de control. <span class="tg h">Hecho</span> El riesgo está menos en el canje que en el reparto de oportunidades y de propiedad intelectual entre sus empresas. La revalorización de The Boring Co. fue el 12,7% del beneficio neto del 3T26. Valor (consejero Gracias): 12,9 mil M a ≈10,7% implícito; queda <strong>refutado</strong> que cobre un sobrecoste (el comparable es la deuda garantizada de xAI al 12,5%) y no se resta del DCF.</li>
+    <li><strong>Desajuste de plazos en SI.</strong> Los ingresos de Anthropic son cancelables por cualquiera de las partes con 90 días de preaviso tras ene/mar-2027; los costes son fijos: 37.840 M de compromisos no cancelables (25.569 M en 2027) y ≈40 mil M con Apollo a 5 a 5,25 años desde el 1S27 (carta vinculante). <span class="tg h">Hecho</span> En la pila de Anthropic, SpaceXAI es el único contrato cancelable a voluntad con 90 días: Amazon, Google y Microsoft no lo son; Lambda (34,9 mil M) sí es hoy terminable. <span class="tg h">Hecho</span> (la cláusula de 90 días tiene dos fuentes primarias) El capex de SI del 3T26 (16,4 mil M) fue 2,2 veces sus ingresos y ≈3,3 veces su EBITDA ajustado; al ritmo actual se comería la caja neta en menos de 12 meses. <span class="tg i">Inferencia</span></li>
+    <li><strong>Calidad del beneficio de SI:</strong> depende de vidas de 5 a 6 años para los servidores, y 23,7 mil M de obra en curso dispararán la D&amp;A al entrar en servicio. El «EBITDA de SI ≈66%» solo sale sumando toda la SBC, incluidos 1.217 M por adquisiciones; sin ella, 38%. <span class="tg i">Inferencia</span></li>
+    <li><strong>ARPU:</strong> tres trimestres en 66, 66 y 69 USD, pero el 424B4 prevé que siga cayendo «over the next few years». <span class="tg h">Hecho</span></li>
+    <li><strong>Gobierno de EE. UU.:</strong> ≈1/5 de los ingresos de 2025, rescindible a su conveniencia y dependiente de quién gobierne. El cliente A va a ≈6,2 mil M al año al ritmo de 9M26; el 3T fue un pico. <span class="tg h">Hecho</span> <span class="tg i">Inferencia</span></li>
+    <li><strong>Oferta y regulación:</strong> ≈2,3 mil M de acciones liberadas desde septiembre, otra liberación el 8-dic y las 6,4 mil M de Musk libres el 12-jun-2027. La FAA no permite que Starship reentre al lugar de lanzamiento sin una exención, que no está garantizada. <span class="tg h">Hecho</span></li>
+    <li><strong>No encontré:</strong> going concern, debilidad material de control interno, pignoración relevante de acciones ni covenants que aprieten.</li>
+  </ul>
+
+  <h3 id="anexo-f">f. Qué haría falta creer para pagar el precio de hoy</h3>
+  <p>Todo a la vez, y aun así solo se llega a ≈108:</p>
+  <ol class="clean">
+    <li><strong>Starlink a ≈107 mil M de EBIT en 2036:</strong> 130 M de hogares pagando ≈52 USD (hoy 13,6 M) y un direct-to-cell de ≈55 mil M, el doble de lo que prevén GSMA, ABI o SatNxt para todo el mercado en 2035, con un margen del 53%. <span class="tg x">Fuente secundaria</span></li>
+    <li><strong>SI cumple la guía del 1T27 (≈100 mil M anualizados) y llega a 10 GW en 2028 a ≥20 mil M por GW</strong>, el doble de lo que cobra CoreWeave cuando la escasez de cómputo ya se alivia. Degradado <span class="tg x">Fuente secundaria</span></li>
+    <li><strong>Anthropic y Google renuevan a varios años.</strong> Hoy suman ≈48 mil M al año, cancelables a 90 días; Google los llama «capacidad puente».</li>
+    <li><strong>Starship baja de 200 USD/kg antes de ≈2035</strong> y los centros de datos orbitales llegan a ≈45 GW en 2040 con márgenes de Starlink. <span class="tg s">Supuesto</span></li>
+    <li><strong>El capital va a proyectos con ROIC del 30% o más</strong>, no a Marte ni a partes vinculadas, contra unos incentivos de Musk ligados a la capitalización y a Marte. <span class="tg h">Hecho</span> (incentivos, 424B4)</li>
+  </ol>
+  <div class="pull">«Que sea el futuro de la humanidad puede ser verdad y aun así no estar barato.»<small>Lo que hace de SpaceX el futuro (Starship, V3, el cómputo orbital) es justo lo que hoy no aparece en los números. «Sí o sí» y «hay algo que el mercado no ve» son el sesgo de compromiso y el FOMO por narrativa que el marco vigila: a 1,7 billones, el mercado lo ve y lo paga.</small></div>
+
+  <h3>Datos fechados que reabrirían el caso</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Fecha</th><th>Dato</th><th>Qué haría</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Fecha">8-dic-2026</td><td data-l="Dato">Último tramo del desbloqueo</td><td data-l="Qué haría">Presión vendedora: informa el timing, no la calidad. Una caída aquí no es margen de seguridad.</td></tr>
+      <tr><td data-l="Fecha">Dic-2026 (4T26)</td><td data-l="Dato">Anthropic a plena capacidad (≈3,1 mil M al mes)</td><td data-l="Qué haría">El EBIT de SI del 4T26 dirá si el 24% sin partidas de adquisición se sostiene.</td></tr>
+      <tr class="hi"><td data-l="Fecha">31-mar-2027 · reapertura obligatoria</td><td data-l="Dato">10-K FY2026: F5 (Anthropic no cancelable hasta ≥2029 o cliente nuevo de SI ≥10% a ≥3 años; margen de SI ≥15%; Connectivity ≥46%), ARPU del 4T26 ≥69, KO-3 ex-Cursor ≥5%, V3 y Starship operativos</td><td data-l="Qué haría">Las tres de F5: re-ejecutar el Paso 9. Falsable duro del abogado del diablo, si se cumplen las tres: backlog a más de 3 años &lt;10% de un backlog &lt;100 mil M, margen GAAP de SI del 4T26 &lt;10% y capex de SI &gt;1,5× sus ingresos → el optimista cae bajo 50 y el ponderado a ≈45.</td></tr>
+      <tr><td data-l="Fecha">30-abr-2027 · reapertura obligatoria</td><td data-l="Dato">Se cierra la ventana de cancelación de Anthropic</td><td data-l="Qué haría">Si cancela, SI se queda con las rentas de Apollo sin cliente. Un 8-K de no renovación o de recorte del cliente B mata el caso alcista en el acto, sea cuando sea.</td></tr>
+      <tr><td data-l="Fecha">1S27 y 2027</td><td data-l="Dato">Arrendamientos de Apollo; espectro de 800 MHz; ≥6 Starship por trimestre (umbral propio)</td><td data-l="Qué haría">Mide si la opcionalidad empieza a tener cadencia.</td></tr>
+      <tr><td data-l="Fecha">12-jun-2027</td><td data-l="Dato">Se liberan las 6,4 mil M de acciones de Musk</td><td data-l="Qué haría">Oferta, no valor.</td></tr>
+      <tr><td data-l="Fecha">25 y 30-nov-2027</td><td data-l="Dato">Caducidad del expediente; cierre de EchoStar</td><td data-l="Qué haría">Re-ejecución completa.</td></tr>
+      <tr><td data-l="Fecha">Cualquier día</td><td data-l="Dato">Cierre de 58 o menos</td><td data-l="Qué haría">Reabre los Pasos 5 y 9.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout sky">
+    <h4>Lo que movería la banda, y lo que no</h4>
+    <p>Si una fuente primaria confirma (a) que Anthropic renueva a varios años sin la cláusula de 90 días y (b) la guía del 1T27 con un EBITDA de SI que no dependa de sumar la SBC, propondría subir el central a ≈50 y la zona a 25 a 35, con verificador y recalibración documentada (paso / candado / antes / después / motivo) en la reapertura del 31-mar-2027. Aun así, 124 quedaría a ≈2,5× el valor. Comprar exigiría precio en zona, tesis nueva, candado A otra vez en sesión limpia y B4 abierto. <span class="tg s">Supuesto</span></p>
+  </div>
+  <p class="small"><strong>Fuentes del anexo</strong> (EDGAR, CIK 1181412 salvo otra indicación): 424B4 de SpaceX, acc. 0001628280-26-042639 (12-jun-2026); 10-Q 2T26, acc. 0001628280-26-052535 (4-ago-2026); 10-Q 3T26, acc. 0001628280-26-066880 (22-oct-2026), Notas 3, 5, 6, 9, 13, 14, 16, 17, 18 y 20; 8-K Ex. 99.1, acc. 0001628280-26-066482 (20-oct-2026); 8-K del 23-jun, 14-ago, 26-oct y 6-nov-2026; Schedule 13G de Musk, acc. 0001104659-26-095936; 424B4 de Anthropic PBC (CIK 2130357), acc. 0001628280-26-074944 (19-nov-2026), págs. 179 a 181. Precio: IBKR, SPCX 124,27 USD, 25-nov-2026. Casi todos los hechos tienen una sola fuente primaria; la cláusula de 90 días, las acciones restringidas de Musk y la deuda con Valor cumplen la regla de dos. La guía del 1T27, el EBITDA de SI, los GW, el contrato con Google y los datos de mercado de terceros salen de fuentes secundarias y están degradados. Suma de partes, probabilidades y tramos: cálculo propio de esta sesión, corregido por el abogado del diablo en sesión limpia.</p>
+</div></section>
+
+<section class="sec" id="lectores"><div class="col">
+  <span class="sn">Después del Paso 10</span>
+  <h2>Lo que dijeron el verificador y el abogado del diablo</h2>
+  <p>Los dos corrieron en sesión limpia sobre la tesis escrita. El verificador cotejó con EDGAR (10-Q 3T26, 424B4 de SpaceX, 8-K de 23-jun, 26-oct y 6-nov, SC 13G) y con el 424B4 de Anthropic; el abogado del diablo atacó los tres pilares de más peso. Ninguno cambia el signo: <strong>el NO aguanta</strong>.</p>
+  <div class="twin">
+    <div class="machine ma">
+      <h3>Verificador</h3>
+      <p class="big">El NO aguanta</p>
+      <p>Las cifras contables cuadran al millón: ingresos, EBIT por segmento, FCF, SBC, D&amp;A, capex por segmento, concentración, deuda, caja neta, acciones y las condiciones de Anthropic. IBKR confirma el precio y los extremos (cierre mínimo 108,27 el 5-ago; cierre máximo 201,80). La aritmética del WACC (12,08%), del valor ponderado (58 / 40 / 28) y de la zona (29 = 40 × 0,73) es correcta.</p>
+    </div>
+    <div class="machine mis">
+      <h3>Abogado del diablo</h3>
+      <p class="big">MODIFICA</p>
+      <p>El NO sobrevive en el signo, pero los tres pilares que más pesan son los más débiles: el ROIC incremental del 2% es un artefacto contable, el falsable de Starlink está mal calibrado y C-11 se aplica a 5,5 meses de historial cuando exige 24. El único fundamento sólido es el precio frente a una suma de partes alcista explícita.</p>
+    </div>
+  </div>
+
+  <h3>Correcciones del verificador, incorporadas</h3>
+  <ul class="clean">
+    <li>El 424B4 de Anthropic se presentó en EDGAR el <strong>19-nov-2026</strong>, no el 18-nov. Corregido en todo el documento.</li>
+    <li>El DCF inverso con rampa de margen lineal exige ≈44% (WACC 12%), ≈38% (WACC 10%) y ≈40% (margen del 28%) en lugar de 42%, 36% y 37%. La cifra depende de la senda; el orden de magnitud se mantiene. Uso «≈42% a 44%».</li>
+    <li>La dimisión del consejero Harrison consta en el 8-K como «not due to any disagreement»: es un hecho neutro y <strong>deja de usarse como señal</strong>.</li>
+    <li>El arrendamiento de GPUs con Apollo (≈40 mil M) es una carta de compromiso vinculante; el contrato marco no está firmado. La compra de espectro a EchoStar está aprobada por la FCC, no cerrada (cierre previsto en nov-2027).</li>
+    <li><strong>KO-2 (SBC/FCF):</strong> con el FCF publicado, el SBC es positivo y el FCF negativo en 2024, 2025 y 9M26, tres periodos seguidos. El «2 de 3» solo sale con la proxy CFO − D&amp;A, un supuesto favorable. Queda <strong>AMBIGUO con sesgo a DISPARA</strong>, pendiente de la convención para FCF ≤ 0 (la misma que en ORCL).</li>
+    <li>DEGRADADOS, sin sostener el veredicto: la tasa libre de riesgo (la consulta del TNX en IBKR del verificador dio error), la beta, la ERP, Amazon «≥110 mil M», el −12,4 mil M de GOOGL, el valor implícito de Cursor (60 mil M) y el Form 144.</li>
+  </ul>
+
+  <h3>Dónde los dos lectores chocan, y cómo lo resuelvo</h3>
+  <div class="callout">
+    <h4>KO-3 (ROIC por debajo del WACC): ¿dispara o no?</h4>
+    <p>El verificador dice que el umbral literal se cumple en cuatro periodos y que diferirlo es cuarentena discrecional: debería <strong>disparar</strong> y el NO registrarse también por knock-out. El abogado del diablo responde que el 2% de retorno incremental está contaminado: de los +86,3 mil M de capital invertido adicional, <strong>42,47 mil M son la contraprestación de Cursor pagada en acciones</strong> (49%, fondo de comercio), el resto es obra en curso que aún no factura, y el EBIT 2023-2025 combina las pérdidas de xAI y X anteriores a la fusión. Sin Cursor, el retorno sube a ≈4,3% sobre nueve meses sin anualizar. <span class="tg i">Inferencia</span></p>
+    <p><strong>Mi decisión:</strong> acepto el ataque del abogado del diablo. Un knock-out tiene que dispararse con evidencia limpia, y esta no lo es. Pero tampoco lo dejo en cuarentena abierta: KO-3 queda AMBIGUO con <strong>gate fechado y métrica fija</strong>, adelantado al 10-K FY2026 (revisión 31-mar-2027): ROIC incremental de SI ex-Cursor y ex-obra en curso, con el EBIT histórico separado del de xAI y X. Por debajo de 5% con la cláusula de 90 días intacta, dispara. El NO <strong>no</strong> se reclasifica como NO por knock-out hoy.</p>
+  </div>
+
+  <h3>Lo que incorporo del abogado del diablo</h3>
+  <ul class="clean">
+    <li><strong>Motivo del NO reescrito:</strong> precio fuera de banda (candado C) contra una suma de partes alcista explícita, no contra un valor central que el propio DCF sesga a la baja al truncar Starship, centros de datos orbitales y la fusión con Tesla. El precio está a ≈2× esa suma, no «a 3,1× el valor».</li>
+    <li><strong>C-11 pasa a INDEFINIDO</strong> y deja de ser motivo: con 5,5 meses de cotización no existe la ventana de 24 meses de cierres que exige. Adaptar C-11 a OPV recientes es una recalibración del método que no hago en esta sesión: queda como decisión abierta para gates.md.</li>
+    <li><strong>F2 recalibrado:</strong> base 45,1% (3T26), confirma la erosión a 38% o menos y refuta el bajista a 50% o más. El umbral anterior (46%) ya estaba casi alcanzado a ritmo de salida.</li>
+    <li><strong>Reaperturas por fundamental</strong> además de la alerta de precio: 10-K FY2026 (31-mar-2027) y ventana de cancelación de Anthropic (30-abr-2027). Quedaban dentro del archivo de 12 meses sin válvula.</li>
+    <li><strong>Falsable duro nuevo (F5)</strong>, con las tres condiciones a la vez (ver Paso 12).</li>
+    <li><strong>Gobernanza depurada:</strong> la «dilución» de 2.941 M a 11.942 M de acciones medias compara una base anterior a la fusión con xAI con otra posterior; no es dilución económica y sale como señal. El 82,4% del voto se cita como pro forma.</li>
+    <li><strong>Prohibición explícita</strong> de exposición a SPCX vía ETP apalancados (SPCF, SPCM, ELON, MUSK, ORBU y el 3× corto SP3S). Compra 0% del NAV, por cualquier vía.</li>
+  </ul>
+  <div class="pull">«Un NO apoyado en un test indefinido es justo el NO que tu patrón de comportamiento ignora.»<small>Abogado del diablo, sobre el riesgo de anclaje y compromiso: 34 de las 36 últimas compras fueron contra la tesis vigente. Por eso el NO queda anclado al precio.</small></div>
+</div></section>
+
+<section class="sec" id="caducidad"><div class="col">
+  <span class="sn">Estado vivo</span>
+  <h2>Caducidad que cierra esta tesis</h2>
+  <p><strong>Ninguna.</strong> Es el primer expediente de SPCX: no hay entrada de SpaceX ni de SPCX en gates.md, ni en Tesis/ ni en _Ultra Tesis/. El verificador tampoco encontró caducidades vencidas sin cerrar que bloqueen abrir un expediente nuevo (revisión por búsqueda textual, no exhaustiva). Este expediente <strong>abre</strong> <code>[CADUCA: 2027-11-25]</code>, con reaperturas obligatorias el 31-mar-2027 y el 30-abr-2027.</p>
+  <p class="small"><strong>30-nov-2026:</strong> registrado en gates.md, sección C, con las dos reaperturas, la alerta de precio y la caducidad. El documento vive en <code>Tesis/SPCX/</code>.</p>
+  <h3>Gates de este expediente y su lectura final</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Gate</th><th>Umbral literal</th><th>Dato</th><th>Lectura</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Gate">KO-1 Estructura VIE</td><td data-l="Umbral">VIE = knock-out permanente</td><td data-l="Dato">Sociedad de Texas con filiales 100% propias {10-Q 3T26, Nota 1} <span class="tg h">Hecho</span></td><td data-l="Lectura"><span class="st ok">Pasa</span></td></tr>
+      <tr><td data-l="Gate">KO-2 SBC &gt; 50% del FCF ajustado ≥3 años</td><td data-l="Umbral">≥3 años consecutivos, sin recompras compensatorias</td><td data-l="Dato">FCF publicado: +105 (2023), −5.387, −13.952, −34.972 M (9M26). Con CFO − D&amp;A: 36%, 40%, 2.318%, 92% <span class="tg h">Hecho</span></td><td data-l="Lectura"><span class="st w">Ambiguo, sesgo a dispara</span></td></tr>
+      <tr><td data-l="Gate">KO-3 ROIC &lt; WACC estructural ≥3 años</td><td data-l="Umbral">Sin fase de inversión creíble y verificable</td><td data-l="Dato">EBIT −3.505 / +466 / −2.589 / TTM −668 M; ROIC incremental ≈2% (≈4,3% ex-Cursor) <span class="tg i">Inferencia</span></td><td data-l="Lectura"><span class="st w">Ambiguo, gate 31-mar-2027</span></td></tr>
+      <tr><td data-l="Gate">KO-4 Reexpresión</td><td data-l="Umbral">Reexpresión de estados o ingresos</td><td data-l="Dato">Ninguna, sin debilidad material; la combinación xAI/X es presentación <span class="tg h">Hecho</span></td><td data-l="Lectura"><span class="st ok">Pasa</span></td></tr>
+      <tr><td data-l="Gate">KO-5 Concentración</td><td data-l="Umbral">&gt;50% de ingresos o CxC, ≥3 años</td><td data-l="Dato">Cliente A 25,2% → 16,6%; cliente B 34,5% del 3T26; un cliente 27,7% de las CxC <span class="tg h">Hecho</span></td><td data-l="Lectura"><span class="st ok">Pasa, vigilar</span></td></tr>
+      <tr><td data-l="Gate">KO-6 Solvencia</td><td data-l="Umbral">Going concern o covenant incumplido</td><td data-l="Dato">Ninguno; caja neta ≈+51 mil M <span class="tg h">Hecho</span></td><td data-l="Lectura"><span class="st ok">Pasa</span></td></tr>
+      <tr><td data-l="Gate">Paso 3: régimen regulatorio (FAA, FCC)</td><td data-l="Umbral">Mecanismo revocable sin recurso = moat roto</td><td data-l="Dato">Vulnerabilidad externa con recurso; espectro EchoStar aprobado por la FCC el 12-may-2026 <span class="tg h">Hecho</span></td><td data-l="Lectura"><span class="st ok">Pasa</span></td></tr>
+      <tr><td data-l="Gate">Candado B: beta medida</td><td data-l="Umbral">WACC bottom-up con beta fechada</td><td data-l="Dato">Diaria 2,14 (R² 0,21), semanal 0,76; uso Blume 1,75, banda 1,4 a 2,1 <span class="tg s">Supuesto</span></td><td data-l="Lectura"><span class="st w">Degradado: WACC en banda</span></td></tr>
+      <tr><td data-l="Gate">C-11 Alcanzabilidad (24 meses de cierres)</td><td data-l="Umbral">El techo de la zona debe haber sido un cierre en 24 meses</td><td data-l="Dato">Solo 5,5 meses de historial; cierre mínimo 108,27, techo de zona 29 <span class="tg h">Hecho</span></td><td data-l="Lectura"><span class="st p">Indefinido (antes: falla)</span></td></tr>
+      <tr><td data-l="Gate">B4 (acta de activación de compras)</td><td data-l="Umbral">B4 cerrado: ningún veredicto autoriza compra</td><td data-l="Dato">Sigue cerrado a 25-nov-2026 {gates.md; acta del 22-ago} <span class="tg h">Hecho</span></td><td data-l="Lectura"><span class="st w">Bloquea</span></td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="sec" id="paso0"><div class="col">
+  <span class="sn">Paso 0</span>
+  <h2>Tu punto de partida</h2>
+  <p>El método pide ≤200 palabras de memoria antes de investigar, y <strong>tienen que ser tuyas</strong>. Lo único que consta del encargo: <em>fuerte convicción en tecnología; quieres apostar fuerte</em>. <span class="tg h">Hecho</span> del encargo. Queda registrado tal cual porque es justo lo que el Paso 0 existe para capturar: la convicción está verbalizada antes del dato. Si lo escribes después de leer esto, anótalo así. Se guarda solo en este navegador.</p>
+  <div class="widget">
+    <h4>Tu monólogo del Paso 0</h4>
+    <p class="wsub">Qué hace SpaceX, por qué gana dinero, por qué dudarías. Sin mirar nada.</p>
+    <div class="note">
+      <label for="p0">Monólogo (≤200 palabras)<textarea id="p0" placeholder="SpaceX hace…, gana dinero porque…, dudaría si…"></textarea></label>
+      <div><button class="btn" id="p0save" type="button">Guardar en este navegador</button></div>
+      <p class="msg" id="p0msg" role="status"></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="paso1"><div class="col">
+  <span class="sn">Paso 1</span>
+  <h2>El mecanismo en una frase</h2>
+  <p class="pull">SpaceX cobra por llevar cosas a órbita con cohetes que reutiliza, usa ese coste propio para desplegar una red de internet por satélite por la que millones de personas pagan una cuota mensual, y gasta la mayor parte de lo que gana y de lo que capta en centros de datos de IA que alquila, sobre todo a otro laboratorio de IA.<small>Propuesta para que la aceptes o la rechaces (J5, juicio tuyo).</small></p>
+  <ul class="clean">
+    <li><strong>Lanzamiento y Starlink:</strong> mecanismo nombrable en palabras llanas. Pasa.</li>
+    <li><strong>SI (Grok, X, Cursor, nube de GPUs):</strong> el mecanismo de beneficio no se puede nombrar sin jerga prestada («superinteligencia», un TAM de billones).</li>
+  </ul>
+  <div class="pause">
+    <h4>Pausa reflexiva</h4>
+    <p>Si no puedes decir en una frase por qué SI ganará dinero, ¿a qué parte del capital se aplica el veto del círculo de competencia?</p>
+    <details><summary>Ver la respuesta</summary><div class="in"><p>A la que hoy absorbe el 83% del capex. Esta tesis sigue adelante solo para documentar el precio.</p></div></details>
+  </div>
+</div></section>
+
+<section class="sec" id="paso2"><div class="col">
+  <span class="sn">Paso 2</span>
+  <h2>Los knock-outs: ninguno dispara limpio, dos ambiguos</h2>
+  <p>Fuentes primarias: 424B4 del 12-jun-2026 (acc. 0001628280-26-042639, estados combinados 2023-2025), 10-Q 3T26 del 22-oct-2026 (acc. 0001628280-26-066880), 8-K del 23-jun, 26-oct y 6-nov-2026, y el 424B4 de Anthropic PBC del 19-nov-2026 como segunda fuente independiente para el cliente B. La tabla completa está en la sección de caducidad.</p>
+  <div class="fig">
+    <h4>Flujo libre publicado y SBC (mil M USD)</h4>
+    <p class="sub">FCF = CFO − compras de PP&amp;E. Tres periodos seguidos con FCF negativo y SBC positivo.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Periodo</th><th class="n">CFO</th><th class="n">Capex</th><th class="n">FCF</th><th class="n">SBC</th><th class="n">SBC / (CFO − D&amp;A)</th></tr></thead>
+      <tbody>
+        <tr><td>2023</td><td class="n">4,52</td><td class="n">4,42</td><td class="n">+0,11</td><td class="n">0,68</td><td class="n">36%</td></tr>
+        <tr><td>2024</td><td class="n">5,78</td><td class="n">11,16</td><td class="n">−5,39</td><td class="n">0,78</td><td class="n">40%</td></tr>
+        <tr><td>2025</td><td class="n">6,79</td><td class="n">20,74</td><td class="n">−13,95</td><td class="n">1,95</td><td class="n">2.318%</td></tr>
+        <tr class="hi"><td>9M26</td><td class="n">13,10</td><td class="n">48,07</td><td class="n">−34,97</td><td class="n">3,83</td><td class="n">92%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">424B4 del 12-jun-2026 y 10-Q 3T26, estados de flujos. <span class="tg h">Hecho</span> La columna CFO − D&amp;A es una proxy elegida por la tesis <span class="tg s">Supuesto</span>; con el FCF publicado la ratio degenera (FCF ≤ 0).</p>
+  </div>
+  <div class="callout">
+    <h4>Contexto obligatorio de deuda</h4>
+    <ul>
+      <li>25 mil M en bonos senior, cupones del 5,35% (2031) al 6,65% (2056). <span class="tg h">Hecho</span> {8-K 23-jun-2026}</li>
+      <li>12,98 mil M de deuda por sale-leaseback fallido con <strong>Valor Equity Partners, cuyo fundador, Antonio Gracias, es consejero</strong>, a ≈10,8% implícito (351 M de intereses en el 3T). <span class="tg h">Hecho</span> <span class="tg i">Inferencia</span> (tipo)</li>
+      <li>Arrendamiento de GPUs con una entidad de <strong>Apollo por ≈40 mil M</strong> desde 1S27 (carta de compromiso; contrato marco sin firmar). La deuda bruta de 2027 pasará de ≈80 mil M. <em>Anexo del 30-nov:</em> financiado con ≈44 mil M en bonos al 7,66% a 8,36%, muy probablemente el mismo vehículo ampliado, no deuda adicional. <span class="tg h">Hecho</span> <span class="tg i">Inferencia</span></li>
+    </ul>
+  </div>
+  <div class="callout sky">
+    <h4>Riesgo de concentración hacia delante</h4>
+    <p>El 424B4 de Anthropic declara acuerdos con SpaceXAI LLC por hasta 120,5 mil M hasta 2029, ≈3,1 mil M al mes con toda la capacidad (esperada en dic-2026), <strong>cancelables por cualquiera de las partes con 90 días de preaviso</strong> tras los periodos no cancelables de ene y mar-2027. A plena capacidad (≈9,3 mil M por trimestre), el cliente B puede rondar el <strong>45% a 50% de los ingresos trimestrales</strong>. No dispara el knock-out (exige ≥3 años), pero eso no lo hace menos frágil. <span class="tg h">Hecho</span> <span class="tg i">Inferencia</span></p>
+  </div>
+</div></section>
+
+<section class="sec" id="paso3"><div class="col">
+  <span class="sn">Paso 3</span>
+  <h2>Tres fosos distintos, y el capital va al que no lo tiene</h2>
+  <div class="bias">
+    <article><h4>Space (lanzamiento): foso de coste, hoy en pérdidas</h4><p>Coste por kilo con primeras etapas reutilizables más cadencia, una escala compartida con su propio cliente cautivo: en 9M26, 81 de 110 lanzamientos Falcon fueron internos para Starlink. <span class="tg h">Hecho</span> Señal incómoda: el segmento pierde ≈1,2 mil M en 9M26 por Starship, la cadencia de Falcon cae de 43 a 33 lanzamientos en el 3T interanual y la masa a órbita de 525 a 476 t. Starship lleva 3 lanzamientos en 9M26, todos internos. <span class="tg h">Hecho</span> Ningún rival igualó la reutilización en la guerra de precios de la década de 2010. <span class="tg i">Inferencia</span> (histórico sin fuente primaria en esta sesión)</p></article>
+    <article><h4>Connectivity (Starlink): el único foso con número</h4><p>Margen operativo de 40,7% en 9M26 (38,6% en 9M25) y 45,1% en el 3T26. El coste marginal de reponer la constelación lo fija el lanzador propio, un coste que ningún rival paga. Test de Sleep: el ARPU cae 17% (83 → 69 USD), así que parte de la escala va al cliente, que es la forma sana del moat. <span class="tg h">Hecho</span> Ataques: Amazon Kuiper, constelaciones chinas, espectro. <span class="tg i">Inferencia</span></p></article>
+    <article><h4>SI (xAI, X, Cursor, nube de GPUs): no encuentro mecanismo</h4><p>De 7,56 mil M de ingresos del 3T26, 7,02 son SI Solutions &amp; Infrastructure (359 M un año antes): sobre todo alquiler de capacidad reservada de GPUs con cuotas mensuales fijas a un competidor de Grok. <span class="tg h">Hecho</span> Es la economía de un neocloud: precio, energía y acceso a chips, no cautividad. Litigio sobre las turbinas de Colossus II. La publicidad de X (538 M) crece 19%. <span class="tg h">Hecho</span> Matiz del abogado del diablo: «sin foso» no implica «ROIC del 2%»; con 120,5 mil M contratados puede rendir como un neocloud. Lo que no tiene es cautividad.</p></article>
+    <article><h4>Dependencia regulatoria (FAA y FCC)</h4><p>Es una vulnerabilidad externa, no el mecanismo del moat; hay recurso administrativo y judicial. Las investigaciones de la FAA retrasaron vuelos de Starship <span class="tg i">Inferencia</span>; el espectro AWS-4 / H-block de EchoStar fue aprobado por la FCC el 12-may-2026, con cierre previsto en nov-2027. <span class="tg h">Hecho</span> No rompe el moat.</p></article>
+  </div>
+</div></section>
+
+<section class="sec" id="paso4"><div class="col">
+  <span class="sn">Paso 4</span>
+  <h2>Scuttlebutt: tres fuentes, tope cumplido</h2>
+  <ol class="clean">
+    <li><strong>Cliente (424B4 de Anthropic, 19-nov-2026).</strong> Confirma cuantía, duración y la cancelabilidad a 90 días. Anthropic diversifica en paralelo: Nscale (44,6 mil M), Lambda (41,3 mil M), AMD y Amazon (cifra «≥110 mil M» no localizada por el verificador <span class="tg l">Laguna</span>). Para Anthropic, SpaceX es un proveedor sustituible. <span class="tg h">Hecho</span></li>
+    <li><strong>Accionistas (SC 13G).</strong> Musk 48,4% de la clase A en base convertida (30-jun-2026); Google LLC 7,2% (30-jun-2026); Gracias/Valor 5,5% a 30-sep, desde 6,5% a 30-jun: <strong>está reduciendo</strong>; Founders Fund ≈1,5%. <span class="tg h">Hecho</span></li>
+    <li><strong>Mercado (listado IBKR del 25-nov-2026).</strong> ETP de 2× y 3× largos (SPCF, SPCM, ELON, MUSK, ORBU), un 3× corto (SP3S), ETF de rendimiento con opciones (XSHP, SPXY, SPXE, ELNY), un «SpaceXAI Lab Ecosystem ETF» (XAIW) y contratos de predicción sobre la fusión Tesla-SpaceX. <span class="tg h">Hecho</span> La señal de euforia más fuerte del archivo.</li>
+  </ol>
+  <p class="small">No se usó Quartr para la llamada del 20-oct-2026: falta la guía 2027 y los comentarios sobre la renovación con Anthropic. <span class="tg l">Laguna</span></p>
+</div></section>
+
+<section class="sec" id="paso5"><div class="col">
+  <span class="sn">Paso 5</span>
+  <h2>Motor de reinversión: el crecimiento se compra, no se gana</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Métrica</th><th>Valor</th><th>Etiqueta</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Métrica">Tasa de reinversión</td><td data-l="Valor">No definida: NOPAT ≈ 0 o negativo; capex de crecimiento 9M26 ≈39,1 mil M</td><td data-l="Etiqueta"><span class="tg h">Hecho</span> <span class="tg i">Inferencia</span></td></tr>
+      <tr><td data-l="Métrica">ROIC incremental 9M26</td><td data-l="Valor">ΔEBIT +1,9 mil M / Δ capital invertido +86,3 mil M ≈ 2%; <strong>≈4,3% sin Cursor</strong> (42,47 mil M en acciones), sin anualizar y con obra en curso</td><td data-l="Etiqueta"><span class="tg i">Inferencia</span></td></tr>
+      <tr><td data-l="Métrica">g derivado</td><td data-l="Valor">≈ 0 orgánico: el crecimiento se financia con la OPV (85,7 mil M), deuda y acciones (Cursor)</td><td data-l="Etiqueta"><span class="tg i">Inferencia</span></td></tr>
+      <tr><td data-l="Métrica">SBC del 3T26</td><td data-l="Valor">2,36 mil M (incluye el ligado a adquisiciones) = 16% de los ingresos</td><td data-l="Etiqueta"><span class="tg h">Hecho</span></td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Qué limita el crecimiento:</strong> energía y GPUs (1,7 GW nominales frente a 0,6 un año antes), capacidad de lanzamiento, espectro y la renovación de Anthropic. <strong>Tasa base</strong> (Chan, Karceski y Lakonishok, 2003): el crecimiento de beneficios no persiste por encima del azar. Los ≈42% a 44% anuales durante diez años que exige el precio están fuera de la distribución histórica para empresas que parten de ≈46 mil M de ingresos. <span class="tg i">Inferencia</span> (sin clase de referencia de ≥30 casos)</p>
+  <p class="small">Corregido tras el abogado del diablo: el salto de acciones medias de 2.941 M a 11.942 M compara una base anterior a la fusión con xAI y la conversión de preferentes con otra posterior. No es dilución económica y no se usa como señal.</p>
+</div></section>
+
+<section class="sec" id="paso6"><div class="col">
+  <span class="sn">Paso 6</span>
+  <h2>Gestión e incentivos, leídos como texto</h2>
+  <ul class="clean">
+    <li><strong>Control:</strong> Musk tiene ≈82,4% del voto (pro forma de la OPV; tras las acciones de Cursor puede ser algo menor). Elige a los consejeros de clase B mientras tenga la mayoría de esa clase y al resto mientras tenga la mayoría combinada. El accionista de clase A no tiene voz efectiva. <span class="tg h">Hecho</span> (424B4)</li>
+    <li><strong>Remuneración:</strong> 1.302 M de acciones restringidas de clase B con voto desde ya. 1.000 M consolidan con hitos de capitalización de 0,5 a 7,5 billones <strong>y</strong> una colonia de ≥1 M de habitantes en Marte; 302 M con hitos de 1,065 a 6,565 billones <strong>y</strong> 100 TW de centros de datos fuera de la Tierra; más 350 M de opciones. Ninguna métrica de ROIC, FCF ni retorno por acción. <span class="tg h">Hecho</span></li>
+    <li><strong>Partes vinculadas:</strong> Valor (consejero Gracias), 12,98 mil M a ≈10,8%; +561 M de revalorización de The Boring Co. en el beneficio del 3T; compras de Megapacks a Tesla; comité especial para evaluar una combinación con Tesla (20-oct-2026). <span class="tg h">Hecho</span></li>
+    <li><strong>Oferta:</strong> desbloqueo de acciones tras los resultados del 3T y último tramo el <strong>8-dic-2026</strong> (328,4 a 797,6 M de acciones). <span class="tg h">Hecho</span></li>
+    <li><strong>Retirado como señal:</strong> la dimisión del consejero Harrison (8-K del 6-nov, «not due to any disagreement») y el Form 144 de 52 M (no verificado).</li>
+  </ul>
+  <p>Lectura: la asignación de capital la decide la convicción de una sola persona sobre mercados de «billones». Ha acertado espectacularmente en lanzamiento y en Starlink. En SI el marcador está vacío.</p>
+</div></section>
+
+<section class="sec" id="paso7"><div class="col">
+  <span class="sn">Paso 7</span>
+  <h2>Percepción variante</h2>
+  <p><strong>Consenso:</strong> monopolio de lanzamiento, Starlink y opcionalidad de IA. <strong>Mi variante:</strong> en el margen, SpaceX es hoy un <strong>neocloud financiado con la caja de Starlink y con el capital de la OPV</strong>, valorado como un monopolio. El dato es público pero poco visible: el capex por segmento del 10-Q (83% en SI) cruzado con la cláusula de 90 días del 424B4 de Anthropic. Si Anthropic no renueva, un tercio de los ingresos del 3T26 depende de una decisión revisable trimestre a trimestre desde la primavera de 2027.</p>
+</div></section>
+
+<section class="sec" id="paso8"><div class="col">
+  <span class="sn">Paso 8</span>
+  <h2>Pre-mortem fechado (25-nov-2026)</h2>
+  <p class="small">Defecto de orden, declarado: las cifras del Paso 9 se calcularon antes de redactar este paso. El pre-mortem se escribió sobre mecanismos del negocio, no sobre la cifra, pero queda contaminado en orden.</p>
+  <ol class="tl">
+    <li><p class="d">2T-3T27 · Anthropic cancela o no renueva</p><p class="t">SI pierde ≈9 mil M por trimestre tras los periodos no cancelables de ene/mar-2027. Métrica: % del cliente B.</p></li>
+    <li><p class="d">2027 · Economía de neocloud</p><p class="t">GPUs arrendadas a cinco años (Apollo, ≈40 mil M) frente a un precio por hora de GPU que cae: margen operativo de SI negativo dos trimestres seguidos.</p></li>
+    <li><p class="d">FY2027 · Erosión de Starlink</p><p class="t">ARPU a la baja, Kuiper, constelaciones chinas y espectro: margen de Connectivity de 38% o menos (umbral recalibrado).</p></li>
+    <li><p class="d">2027 · Transferencias al controlador</p><p class="t">Fusión con Tesla con un ratio desfavorable para la clase A, o más financiación vinculada a tipos altos.</p></li>
+    <li><p class="d">8-dic-2026 en adelante · Oferta</p><p class="t">Desbloqueo e hitos de remuneración que premian el tamaño. Afecta al precio, no al valor.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="paso9"><div class="col">
+  <span class="sn">Paso 9</span>
+  <h2>El precio como pregunta, en dólares</h2>
+  <h3>1. Lo que el precio exige (DCF inverso)</h3>
+  <p class="pull">Con un EV de ≈1.645 mil M, WACC del 12%, crecimiento terminal de 3,5% y un margen de FCF que pasa de −40% a 22%, los ingresos tendrían que crecer ≈42% a 44% al año durante diez años: de ≈46 mil M en 2026 a ≈1,5 billones en 2036, con FCF ≈334 mil M.<small>A WACC 10%: ≈36% a 38%. Con márgenes alcistas del 28%: ≈37% a 40%. El rango depende de la senda de margen (corrección del verificador).</small></p>
+
+  <h3>2. La tasa, componente a componente (candado B)</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Componente</th><th>Valor</th><th>Fuente y fecha</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Componente">Tasa libre</td><td data-l="Valor">4,90%</td><td data-l="Fuente">UST 10 años, cierre del 24-nov-2026 (CBOE TNX 49,04 vía IBKR, contrato 416921). <span class="tg h">Hecho</span> El verificador no pudo repetir la consulta: degradado.</td></tr>
+      <tr><td data-l="Componente">Beta</td><td data-l="Valor">1,75 (banda 1,4 a 2,1)</td><td data-l="Fuente">Diaria de 115 sesiones frente al SPY 2,14 (R² 0,21); semanal 0,76 (R² 0,03). Blume de la diaria. <span class="tg s">Supuesto</span> (comparables no medidos)</td></tr>
+      <tr><td data-l="Componente">Prima de mercado</td><td data-l="Valor">4,20% (3,7 a 4,6%)</td><td data-l="Fuente">Damodaran, 1-oct-2026; no verificada para noviembre. <span class="tg s">Supuesto</span></td></tr>
+      <tr><td data-l="Componente">Ke</td><td data-l="Valor">12,25%</td><td data-l="Fuente">4,90 + 1,75 × 4,20. <span class="tg i">Inferencia</span></td></tr>
+      <tr><td data-l="Componente">Kd</td><td data-l="Valor">6,0% antes, 4,7% después de impuestos</td><td data-l="Fuente">Cupones de 5,35% a 6,65% <span class="tg h">Hecho</span>; marginal <span class="tg s">Supuesto</span></td></tr>
+      <tr class="hi"><td data-l="Componente"><strong>WACC</strong></td><td data-l="Valor"><strong>≈12,1% (10,1% a 14,6%)</strong></td><td data-l="Fuente">Pesos a mercado E 97,8% / D 2,2%. Ningún tier de calidad interviene en la tasa.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>3. DCF directo por escenarios (USD por acción)</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Escenario (prob.)</th><th class="n">Ingresos 2036</th><th class="n">FCF 2036</th><th class="n">WACC 10%</th><th class="n">WACC 12%</th><th class="n">WACC 14,5%</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Escenario">Bajista (25%): Anthropic se va, Starlink crece 15-20%</td><td class="n" data-l="Ingresos">151</td><td class="n" data-l="FCF">23</td><td class="n" data-l="WACC 10%">12</td><td class="n" data-l="WACC 12%">8,5</td><td class="n" data-l="WACC 14,5%">6</td></tr>
+      <tr><td data-l="Escenario">Base (50%): 2027 +70%, luego 30% → 10%</td><td class="n" data-l="Ingresos">358</td><td class="n" data-l="FCF">79</td><td class="n" data-l="WACC 10%">46</td><td class="n" data-l="WACC 12%">32,5</td><td class="n" data-l="WACC 14,5%">23</td></tr>
+      <tr><td data-l="Escenario">Alcista (25%): 2027 +90%, luego 45% → 12%</td><td class="n" data-l="Ingresos">710</td><td class="n" data-l="FCF">199</td><td class="n" data-l="WACC 10%">126</td><td class="n" data-l="WACC 12%">87</td><td class="n" data-l="WACC 14,5%">60</td></tr>
+      <tr class="hi"><td data-l="Escenario"><strong>Ponderado</strong></td><td class="n" data-l="Ingresos"></td><td class="n" data-l="FCF"></td><td class="n" data-l="WACC 10%"><strong>58</strong></td><td class="n" data-l="WACC 12%"><strong>40</strong></td><td class="n" data-l="WACC 14,5%"><strong>28</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Ingresos y FCF en mil M USD; owner earnings después de SBC; ≈14,08 mil M de acciones diluidas. Las cifras por escenario son modelo propio. <span class="tg s">Supuesto</span> El DCF no modela Marte ni centros de datos orbitales, que es justo lo que el precio descuenta.</p>
+
+  <h3>4. Contraste: suma de partes alcista (abogado del diablo)</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Parte</th><th>Método</th><th class="n">Valor (mil M USD)</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Parte">Starlink</td><td data-l="Método">≈9,5 mil M de EBIT anualizado, creciendo &gt;50%, a 50×</td><td class="n" data-l="Valor">≈475</td></tr>
+      <tr><td data-l="Parte">SI</td><td data-l="Método">≈37 mil M de ingresos anuales contratados a 4-5× ventas</td><td class="n" data-l="Valor">≈150</td></tr>
+      <tr><td data-l="Parte">Lanzamiento</td><td data-l="Método">Cuasi monopolio del NSSL</td><td class="n" data-l="Valor">100 a 150</td></tr>
+      <tr><td data-l="Parte">Caja neta</td><td data-l="Método">10-Q 3T26</td><td class="n" data-l="Valor">51</td></tr>
+      <tr class="hi"><td data-l="Parte"><strong>Total</strong></td><td data-l="Método">≈14,08 mil M de acciones</td><td class="n" data-l="Valor"><strong>775 a 825 → ≈55 a 60 USD</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p>La suma de partes generosa cae sobre el techo de la banda (58). La capitalización de hoy (≈1.696 mil M) es ≈2× esa suma. <strong>Candado C:</strong> el precio está fuera de la banda por más del doble de su techo: decidible. <strong>Asimetría con signo:</strong> negativa; el precio supera incluso el alcista a WACC 12% (87). <strong>Trampa de valor:</strong> no aplica; no hay desvalorización, hay crecimiento. <span class="tg i">Inferencia</span></p>
+  <p class="small"><strong>Superada por el anexo del 25-nov:</strong> la suma de partes por unidad, con lo oculto ya medido, sitúa el techo alcista explícito en ≈104 a 110 (muy optimista a WACC 12%, corregido). La banda de valor sigue en 28 a 58. <a href="#anexo-c">Ver la tabla</a>.</p>
+
+  <div class="fig">
+    <h4>Zona (margen de seguridad del 27%)</h4>
+    <p class="sub">Bloque 3 «Frontera», MOTOR v3 §7. La asignación al bloque es supuesto y afecta solo al margen, nunca al WACC.</p>
+    <div class="rows">
+      <div class="row"><div class="rl"><span>Ganga</span><em>≤20</em></div><div class="bar moss"><i style="width:9%"></i></div></div>
+      <div class="row"><div class="rl"><span>Compra (bloqueada)</span><em>20 a 29</em></div><div class="bar moss"><i style="width:4.1%;left:9.1%"></i></div></div>
+      <div class="row"><div class="rl"><span>Valor razonable</span><em>29 a 58 · central ≈40</em></div><div class="bar sky"><i style="width:13.2%;left:13.2%"></i></div></div>
+      <div class="row"><div class="rl"><span>Sobrevalorado</span><em>≥58 · hoy 124,90</em></div><div class="bar b"><i style="width:73.6%;left:26.4%"></i></div></div>
+    </div>
+    <p class="src">Ancho de barras sobre una escala de 0 a 220 USD. C-11 (el techo de 29 debe haber sido cierre en 24 meses): <strong>indefinido</strong>, con 5,5 meses de historial y cierre mínimo de 108,27 (5-ago-2026). <span class="tg h">Hecho</span></p>
+  </div>
+</div></section>
+
+<section class="sec" id="paso10"><div class="col">
+  <span class="sn">Paso 10</span>
+  <h2>Candado A: ejecutado, resultado MODIFICA</h2>
+  <p>El abogado del diablo corrió en sesión limpia aunque es opcional para un NO: no hay capital en riesgo, pero el patrón de compras contra la tesis vigente lo justifica. <strong>No veta</strong> (no hay compra que vetar) y <strong>modifica</strong> los fundamentos del NO. Todo lo que cambia está en la sección <a href="#lectores">Lo que dijeron el verificador y el abogado del diablo</a>. Si algún día se propone una compra, el candado vuelve a ser obligatorio y bloqueante, con una sesión limpia nueva sobre el 10-K FY2026.</p>
+  <div class="callout sky">
+    <h4>El dato que resolvería la tesis, según el abogado del diablo</h4>
+    <p>El 10-K FY2026 (revisión 31-mar-2027): (i) PP&amp;E de SI separado entre activos en servicio y obra en curso, y el fondo de comercio de Cursor aparte, para recalcular el ROIC incremental; (ii) márgenes del 4T26 de Connectivity (umbral 46%) y de SI (15%); (iii) estado del acuerdo con Anthropic tras ene/mar-2027. Si (i) da ≥10% anualizado y se cumplen (ii) y (iii), la suma de partes sube a ≈90 a 100 y el NO deja de ser decidible a 124,90. Si (i) queda bajo 5% con la cláusula de 90 días intacta, KO-3 dispara con evidencia limpia.</p>
+    <p><strong>Anexo del 25-nov:</strong> un segundo abogado del diablo, en sesión limpia, corrigió el caso muy optimista de ≈129 a ≈105 a 110. Con la economía por segmento ya leída, ni el escenario perfecto a WACC de mercado justifica 124.</p>
+  </div>
+</div></section>
+
+<section class="sec" id="paso11"><div class="col">
+  <span class="sn">Paso 11</span>
+  <h2>Veredicto y delta</h2>
+  <div class="verdict">
+    <p class="vs">Una de cuatro salidas posibles</p>
+    <p class="vb">NO · motivo precio</p>
+    <p class="vt">Precio de 124,90 frente a una banda de valor de 28 a 58 (central ≈40): ≈2× el techo. Ni el caso muy optimista corregido del anexo (≈104 a 110) llega; el valor ponderado razonable es ≈51. Compra 0% del NAV, también vía ETP apalancados. Archivo exterior hasta el 25-nov-2027 con reaperturas obligatorias el 31-mar-2027 y el 30-abr-2027, y alerta de precio en cierres de 58 o menos. No es «no comprar todavía»: el precio no está cerca de la banda. No es NO DECIDIBLE: está fuera por más del doble.</p>
+  </div>
+  <p><strong>Delta frente al borrador del encargo.</strong> «Convicción tecnológica, apostar fuerte» → la tecnología es real, pero el negocio que se compra en el margen no es el que se admira. Starlink es extraordinaria; el conglomerado reinvierte con un retorno incremental aún no demostrado, se concentra en un cliente-competidor cancelable a 90 días, lo controla una sola persona con incentivos de capitalización y cotiza a un precio que exige ≈42% a 44% anual durante diez años.</p>
+  <p><strong>Delta frente a la tesis antes de los lectores.</strong> (a) El motivo pasa de «C-11 invariante» a «candado C contra la suma de partes alcista». (b) C-11 de FALLA a INDEFINIDO. (c) KO-2 a ambiguo con sesgo a dispara. (d) KO-3 sigue ambiguo, con gate adelantado al 31-mar-2027 y métrica ex-Cursor. (e) F2 recalibrado y F5 nuevo. (f) Reaperturas por fundamental. (g) Anthropic 19-nov, Harrison y la «dilución» retirados como señal. (h) Prohibición de ETP apalancados.</p>
+  <p><strong>Test del hoy:</strong> sin posición. ¿Comprarías hoy a 124,90 con esta tesis? <strong>No.</strong> Mantener cero es lo que se justifica. <strong>Alternativa real:</strong> efectivo; la exposición a SpaceX ya existe vía GOOGL.</p>
+  <div class="widget">
+    <h4>Tu monólogo final y el delta</h4>
+    <p class="wsub">Reescribe el del Paso 0 y termina con una frase que empiece por «dudaría si…».</p>
+    <div class="note">
+      <label for="p11">Monólogo final<textarea id="p11" placeholder="Tras la tesis, creo que… y dudaría si…"></textarea></label>
+      <div><button class="btn" id="p11save" type="button">Guardar en este navegador</button></div>
+      <p class="msg" id="p11msg" role="status"></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="paso12"><div class="col">
+  <span class="sn">Paso 12</span>
+  <h2>Diario y falsables</h2>
+  <p>Predicciones falsables con fecha, fijadas antes de ver el resultado. <span class="tg s">Supuesto</span> en los umbrales.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>#</th><th>Métrica y base</th><th>Refuta / confirma</th><th>Revisión</th></tr></thead>
+    <tbody>
+      <tr><td data-l="#">F1</td><td data-l="Métrica">FCF (CFO − PP&amp;E) del FY2027. Base 9M26 −34,97 mil M (≈−46,6 anualizado)</td><td data-l="Refuta / confirma">≥0 refuta mi NO; ≤−40 mil M confirma la quema estructural</td><td data-l="Revisión">10-K FY2027 · 31-mar-2028</td></tr>
+      <tr class="hi"><td data-l="#">F2</td><td data-l="Métrica">Margen operativo de Connectivity del FY2027. <strong>Base 45,1% (3T26)</strong> (recalibrado)</td><td data-l="Refuta / confirma">≥50% refuta el bajista; ≤38% confirma la erosión</td><td data-l="Revisión">10-K FY2027 · 31-mar-2028</td></tr>
+      <tr><td data-l="#">F3</td><td data-l="Métrica">Cliente B como % de los ingresos del 3T27. Base 34,5%</td><td data-l="Refuta / confirma">≤10% confirma la fragilidad de SI; ≥30% con contrato ampliado más allá de 2029 en un filing la refuta</td><td data-l="Revisión">10-Q 3T27 · 30-nov-2027</td></tr>
+      <tr><td data-l="#">F4</td><td data-l="Métrica">ROIC TTM = EBIT × 0,79 / (patrimonio + deuda − caja y valores). Base negativa</td><td data-l="Refuta / confirma">&lt;3%: KO-3 dispara definitivamente; ≥8%: se descarta</td><td data-l="Revisión">10-K FY2027 · 31-mar-2028</td></tr>
+      <tr class="hi"><td data-l="#">F5</td><td data-l="Métrica">A la vez: (a) Anthropic no cancelable hasta ≥2029 o cliente nuevo de SI ≥10% con contrato ≥3 años; (b) margen de SI del 4T26 ≥15%; (c) margen de Connectivity del 4T26 ≥46% (nuevo, del abogado del diablo)</td><td data-l="Refuta / confirma">Las tres: re-ejecutar el Paso 9 antes del archivo. Con un cierre ≤90 tras el desbloqueo del 8-dic, el expediente pasa a VIGILAR o NO DECIDIBLE</td><td data-l="Revisión">10-K FY2026 u 8-K · 31-mar-2027</td></tr>
+      <tr><td data-l="#">KO-3</td><td data-l="Métrica">ROIC incremental de SI ex-Cursor y ex-obra en curso, EBIT histórico sin xAI/X previos</td><td data-l="Refuta / confirma">&lt;5% con la cláusula de 90 días intacta: dispara; ≥10% anualizado: se descarta</td><td data-l="Revisión">10-K FY2026 · 31-mar-2027</td></tr>
+    </tbody>
+  </table></div>
+  <ol class="tl">
+    <li><p class="d">Hoy, 25 nov 2026</p><p class="t">Tesis abierta; NO por precio; registro en gates.md con [CADUCA: 2027-11-25].</p></li>
+    <li><p class="d">8 dic 2026</p><p class="t">Último tramo del desbloqueo (hasta 797,6 M de acciones). Una caída aquí no es margen de seguridad.</p></li>
+    <li><p class="d">Ene y mar 2027</p><p class="t">Fin de los periodos no cancelables de Anthropic.</p></li>
+    <li><p class="d">31 mar 2027 · reapertura obligatoria</p><p class="t">10-K FY2026: KO-3 recalculado y F5.</p></li>
+    <li><p class="d">30 abr 2027 · reapertura obligatoria</p><p class="t">Estado de los acuerdos con Anthropic tras la ventana de cancelación.</p></li>
+    <li><p class="d">25 nov 2027</p><p class="t">Caducidad del expediente (F3 se lee el 30-nov-2027).</p></li>
+  </ol>
+  <div class="callout">
+    <h4>Borrador para gates.md</h4>
+    <p>Registrado en gates.md el 30-nov-2026, a pedido de Felipe (sección C, entrada SPCX). Texto original del 25-nov:</p>
+    <pre class="code">SPCX · 2026-11-25 · NO (motivo precio, candado C) · compra 0% NAV (incluidos ETP apalancados) · [CADUCA: 2027-11-25]
+Reaperturas obligatorias: 2027-03-31 (10-K FY2026: KO-3 ex-Cursor, F5) · 2027-04-30 (ventana de cancelación de Anthropic)
+Alerta: cierre ≤58 → reabrir Pasos 5 y 9 · Falsables F1-F5 (tabla del Paso 12)
+Decisión abierta: recalibrar C-11 para OPV con &lt;24 meses de historial (no hecho en esta sesión, C6)</pre>
+  </div>
+</div></section>
+
+<section class="sec" id="sesgos"><div class="col">
+  <h2>Sesgos cazados en esta sesión</h2>
+  <div class="bias">
+    <article><h4>FOMO y narrativa</h4><p>«Quieres apostar fuerte» en un valor con todas las marcas de euforia: ETP de 2× y 3×, ETF «SpaceXAI» y mercados de predicción. El folleto afirma un TAM de 28,5 billones, el «mayor de la historia humana»: narrativa del management, no un dato.</p><p class="anti">Antídoto (Klarman): el efectivo es una posición legítima frente a una asimetría negativa.</p></article>
+    <article><h4>Halo del consumidor</h4><p>Starlink, X y Grok se usan y se admiran. La admiración por el producto no es el ROIC del conglomerado.</p></article>
+    <article><h4>Compromiso y consistencia</h4><p>«Apostar fuerte» ya está verbalizado, y verbalizar endurece la posición. Con 34 de las 36 últimas compras contra la tesis vigente, la vía de fuga probable es tratar el NO como un tecnicismo y entrar por un ETP apalancado. Por eso el NO queda anclado al precio y los ETP quedan prohibidos por escrito.</p></article>
+    <article><h4>Anclaje y concentración</h4><p>El precio de la OPV (135) y el máximo (201,80) no son valor; un −38% desde el máximo no crea margen de seguridad. La cartera es ≈83% tecnología y ya expone a SpaceX vía GOOGL (≈8% del NAV; −12,4 mil M antes de impuestos de Alphabet en el 3T26, dato no verificado aquí).</p></article>
+  </div>
+</div></section>
+
+<section class="sec" id="lagunas"><div class="col">
+  <h2>Lagunas y fallos de proceso</h2>
+  <ul class="clean">
+    <li><strong>Beta degradada:</strong> 5,5 meses de cotización; diaria (2,14) y semanal (0,76) inestables. La banda de comparables (1,4 a 2,1) no se midió. <span class="tg s">Supuesto</span></li>
+    <li><strong>Tasa libre y ERP:</strong> la consulta del TNX no se pudo repetir; la ERP es del 1-oct-2026 y no está verificada para noviembre.</li>
+    <li><strong>Identidad de los clientes:</strong> SpaceX no los nombra. A = Gobierno de EE. UU. <span class="tg i">Inferencia</span>; B = Anthropic <span class="tg i">Inferencia</span> fuerte, con el 424B4 de Anthropic. Para el cliente A y los knock-outs que pasan, las dos fuentes son del mismo emisor.</li>
+    <li><strong>Sin transcript</strong> de la llamada del 20-oct-2026 ni del Exhibit 99.1: falta la guía 2027, la cadencia de Starship y la renovación con Anthropic. <span class="tg l">Laguna</span></li>
+    <li><strong>Competencia</strong> (Kuiper, Blue Origin, China) y episodios históricos del moat sin fuente primaria. <span class="tg i">Inferencia</span></li>
+    <li><strong>10-K FY2026 pendiente</strong> (feb-mar 2027): los ingresos de 2026 (≈46 mil M) son <span class="tg s">Supuesto</span>.</li>
+    <li><strong>No verificados:</strong> −12,4 mil M de GOOGL, Amazon «≥110 mil M», valor implícito de Cursor (60 mil M), Form 144. Ninguno sostiene el veredicto.</li>
+    <li><strong>Paso 0 sin escribir</strong> por ti, y <strong>pre-mortem contaminado en orden</strong> (Paso 9 calculado antes del Paso 8).</li>
+    <li><strong>Convenciones pendientes:</strong> la ratio SBC/FCF con FCF ≤ 0, la definición de «estructural» en ROIC &lt; WACC (también en ORCL) y C-11 para OPV recientes.</li>
+    <li><strong>Fecha del encargo:</strong> el guion del flujo indicaba 20-nov-2026; la tesis se fechó con los datos reales del 25-nov-2026 (precio, beta hasta el 24-nov y el 424B4 de Anthropic del 19-nov).</li>
+  </ul>
+</div></section>
+
+<section class="sec" id="datos"><div class="col">
+  <h2>Datos, fuentes y glosario</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Dato</th><th>Fuente</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Dato">Resultados del 3T26 y 9M26, segmentos, clientes, deuda</td><td data-l="Fuente">10-Q 3T26, acc. 0001628280-26-066880 (22-oct-2026), EDGAR CIK 0001181412; nota de resultados en el 8-K del 20-oct-2026</td></tr>
+      <tr><td data-l="Dato">Estados combinados 2023-2025, gobierno, remuneración, desbloqueo</td><td data-l="Fuente">424B4 del 12-jun-2026, acc. 0001628280-26-042639</td></tr>
+      <tr><td data-l="Dato">Bonos senior, Apollo, dimisión de Harrison</td><td data-l="Fuente">8-K acc. 0001628280-26-044955 (23-jun), 0001104659-26-118614 (26-oct), 0001628280-26-071689 (6-nov)</td></tr>
+      <tr><td data-l="Dato">Acuerdos SpaceXAI–Anthropic</td><td data-l="Fuente">424B4 de Anthropic, PBC (CIK 0002130357), acc. 0001628280-26-074944, 19-nov-2026</td></tr>
+      <tr><td data-l="Dato">Accionistas</td><td data-l="Fuente">SC 13G acc. 0001193125-26-352289 (Google); 13G/A 0001213900-26-120715 (Gracias); 13G/A 0001426012-26-000007 (Founders Fund)</td></tr>
+      <tr><td data-l="Dato">Precio, historial, beta</td><td data-l="Fuente">IBKR get_price_snapshot y get_price_history, contratos 890493863 (SPCX, Nasdaq) y 756733 (SPY), 25-nov-2026</td></tr>
+      <tr><td data-l="Dato">Tasa libre y prima de mercado</td><td data-l="Fuente">CBOE TNX vía IBKR (contrato 416921), 24-nov-2026; Damodaran, 1-oct-2026</td></tr>
+      <tr><td data-l="Dato">Estado vivo</td><td data-l="Fuente">gates.md (B4 cerrado); _Refundacion/2026-08-22_Acta_Activacion_B4.md</td></tr>
+      <tr><td data-l="Dato">Anexo del 25-nov</td><td data-l="Fuente">10-Q 2T26 (acc. 0001628280-26-052535) y 3T26; 424B4; 8-K Ex. 99.1 (acc. 0001628280-26-066482) y 8-K del 14-ago; 13G de Musk (acc. 0001104659-26-095936); 424B4 de Anthropic, págs. 179 a 181; IBKR SPCX 124,27 y TSLA 381,88</td></tr>
+      <tr><td data-l="Dato">Lectores</td><td data-l="Fuente">Agente verificador y agente abogado del diablo, sesiones limpias del 25-nov-2026</td></tr>
+    </tbody>
+  </table></div>
+  <details><summary>Glosario</summary><div class="in">
+    <p><strong>SI:</strong> segmento de IA (xAI, X, Cursor y nube de GPUs). <strong>Neocloud:</strong> proveedor que alquila capacidad de GPUs, tipo CoreWeave. <strong>FCF:</strong> flujo operativo menos compras de PP&amp;E. <strong>SBC:</strong> remuneración en acciones. <strong>ROIC incremental:</strong> aumento del beneficio operativo dividido entre el capital invertido adicional. <strong>Suma de partes:</strong> valorar cada negocio por separado y sumar. <strong>Candado C:</strong> bandas, no puntos; solo se decide si el precio cae fuera de la banda. <strong>C-11:</strong> test de alcanzabilidad de la zona contra cierres de 24 meses. <strong>B4:</strong> acta de activación de compras; cerrada, ningún veredicto autoriza comprar. <strong>ETP apalancado:</strong> producto que multiplica la variación diaria del subyacente.</p>
+  </div></details>
+</div></section>
+</main>
+
+<footer><div class="col">
+  <p><strong>Nota de encuadre.</strong> Este documento es un análisis fundamental con el método QG. No es asesoramiento de inversión personalizado y no soy asesor registrado; las decisiones de capital son tuyas. Las cifras de mercado están fechadas al 25 de noviembre de 2026; la tesis se reabre el 31 de marzo de 2027 con el 10-K FY2026 y caduca el 25 de noviembre de 2027. Anexo del 30-nov con precio de IBKR del 29-nov (132,63). Conflicto de interés: el autor es Claude, un modelo de Anthropic, y el cliente B de SpaceX es Anthropic por inferencia fuerte.</p>
+</div></footer>
+
+<div class="tip" id="tip" role="tooltip"></div>
+<script>
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var NS="http://www.w3.org/2000/svg";
+function S(tag,attrs,txt){var e=document.createElementNS(NS,tag);for(var k in attrs){e.setAttribute(k,attrs[k])}if(txt!=null)e.textContent=txt;return e}
+
+/* tema, índice, progreso */
+var root=document.documentElement,tb=$("#themeBtn");
+function isDark(){var t=root.getAttribute("data-theme");return t?t==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches}
+function lab(){tb.textContent=isDark()?"Modo claro":"Modo oscuro"}
+tb.addEventListener("click",function(){root.setAttribute("data-theme",isDark()?"light":"dark");lab()});lab();
+var ib=$("#idxBtn"),ix=$("#idx");
+ib.addEventListener("click",function(){var o=ix.hidden;ix.hidden=!o;ib.setAttribute("aria-expanded",String(o))});
+$$("#idx a").forEach(function(a){a.addEventListener("click",function(){ix.hidden=true;ib.setAttribute("aria-expanded","false")})});
+var pr=$("#prog");function sc(){var h=document.documentElement.scrollHeight-innerHeight;pr.style.transform="scaleX("+(h>0?Math.min(1,scrollY/h):0)+")"}
+addEventListener("scroll",sc,{passive:true});sc();
+
+/* tooltip */
+var tip=$("#tip");
+function showTip(e,t){tip.innerHTML=t;tip.classList.add("on");var x=(e.clientX||0)+12,y=(e.clientY||0)+12;var w=tip.offsetWidth;if(x+w>innerWidth-8)x=innerWidth-w-8;tip.style.left=Math.max(8,x)+"px";tip.style.top=y+"px"}
+function hideTip(){tip.classList.remove("on")}
+function bindTips(el){$$("[data-tip]",el).forEach(function(n){
+  n.addEventListener("mousemove",function(e){showTip(e,n.getAttribute("data-tip"))});
+  n.addEventListener("mouseleave",hideTip);
+  n.addEventListener("click",function(e){showTip(e,n.getAttribute("data-tip"));setTimeout(hideTip,2600)});
+  n.addEventListener("focus",function(){var r=n.getBoundingClientRect();showTip({clientX:r.left,clientY:r.bottom},n.getAttribute("data-tip"))});
+  n.addEventListener("blur",hideTip);
+})}
+function mk(el,w,h,label){var s=S("svg",{viewBox:"0 0 "+w+" "+h,width:"100%","class":"chart",role:"img","aria-label":label,"preserveAspectRatio":"xMidYMid meet"});s.style.maxWidth=w+"px";el.appendChild(s);return s}
+
+/* ---------- termómetro (USD por acción) ---------- */
+var REF=124.9;
+var thermoLive=function(){};
+function thermo(el){
+  var W=360,H=460,top=18,bot=H-30,min=0,max=215,x0=70;
+  var s=mk(el,W,H,"Termómetro de precio de SpaceX en dólares");
+  function y(p){return top+(max-p)/(max-min)*(bot-top)}
+  [0,50,100,150,200].forEach(function(t){s.appendChild(S("line",{x1:x0-8,x2:W-8,y1:y(t),y2:y(t),"class":"gl"}));s.appendChild(S("text",{x:x0-14,y:y(t)+4,"text-anchor":"end","class":"ax"},String(t)))});
+  /* zona de compra */
+  s.appendChild(S("rect",{x:x0,y:y(29),width:30,height:y(20)-y(29),style:"fill:var(--moss)",rx:3,"data-tip":"<b>Zona de compra (bloqueada)</b><br>20 a 29 USD: valor central ≈40 menos 27% de margen de seguridad. Ganga ≤20."}));
+  s.appendChild(S("text",{x:x0+94,y:y(22)+4,"class":"ax",style:"fill:var(--moss-ink)"},"Compra 20-29"));
+  /* banda de valor */
+  s.appendChild(S("rect",{x:x0+38,y:y(58),width:40,height:y(28)-y(58),style:"fill:var(--sky);opacity:.32",rx:3,"data-tip":"<b>Banda de valor</b><br>28 (WACC 14,5%) a 58 (WACC 10%), ponderado de tres escenarios. Extremos: 6 a 126."}));
+  s.appendChild(S("line",{x1:x0+38,x2:x0+78,y1:y(40),y2:y(40),style:"stroke:var(--sky-ink);stroke-width:3","data-tip":"<b>Valor central ≈40</b><br>WACC 12%; escenarios 25/50/25 (supuesto)."}));
+  s.appendChild(S("rect",{x:x0+82,y:y(110),width:6,height:y(104)-y(110),style:"fill:var(--ink2)",rx:1,"data-tip":"<b>Techo alcista explícito</b><br>≈104 a 110 USD (anexo del 25-nov): caso muy optimista por unidad a WACC 12%, corregido por el abogado del diablo desde ≈129."}));
+  s.appendChild(S("text",{x:x0+78,y:y(107)+4,"text-anchor":"end","class":"ax"},"Alcista 104-110"));
+  s.appendChild(S("text",{x:x0+94,y:y(40)+4,"class":"axb"},"Valor ≈40"));
+  s.appendChild(S("text",{x:x0+94,y:y(62)+4,"class":"ax"},"Techo banda 58"));
+  /* precio */
+  var hlTip="<b>SPCX en Nasdaq</b><br>Intradía del 25-nov-2026: US$124,90 (−0,72% en el día)";
+  var hl=s.appendChild(S("line",{x1:x0-8,x2:W-8,y1:y(REF),y2:y(REF),style:"stroke:var(--clay);stroke-width:2.4","data-tip":hlTip}));
+  var ht=s.appendChild(S("text",{x:W-8,y:y(REF)+16,"text-anchor":"end",style:"fill:var(--clay-ink);font:700 12px var(--sans)"},"Hoy 124,90"));
+  /* referencias de mercado */
+  s.appendChild(S("line",{x1:x0-8,x2:W-8,y1:y(135),y2:y(135),style:"stroke:var(--ink2);stroke-width:1.4;stroke-dasharray:5 4","data-tip":"<b>Precio de la OPV</b><br>135,00 USD (12-jun-2026)"}));
+  s.appendChild(S("text",{x:W-8,y:y(135)-6,"text-anchor":"end","class":"axb"},"OPV 135"));
+  s.appendChild(S("line",{x1:x0-8,x2:W-8,y1:y(108.27),y2:y(108.27),style:"stroke:var(--stone);stroke-dasharray:2 4","data-tip":"<b>Cierre mínimo desde la OPV</b><br>108,27 USD (5-ago-2026); mínimo intradía 104,83"}));
+  s.appendChild(S("text",{x:W-8,y:y(108.27)+15,"text-anchor":"end","class":"ax"},"Mín. cierre 108,27"));
+  s.appendChild(S("line",{x1:x0-8,x2:W-8,y1:y(201.8),y2:y(201.8),style:"stroke:var(--stone);stroke-dasharray:2 4","data-tip":"<b>Cierre máximo</b><br>201,80 USD (16-jun-2026); máximo intradía 225,64"}));
+  s.appendChild(S("text",{x:W-8,y:y(201.8)+15,"text-anchor":"end","class":"ax"},"Máx. cierre 201,80"));
+  s.appendChild(S("text",{x:x0+39,y:bot+20,"text-anchor":"middle","class":"ax"},"USD por acción"));
+
+  var lg=S("g",{});s.appendChild(lg);
+  function hit(t,ly){try{var b=t.getBBox(),ts=s.querySelectorAll("text"),i,c;if(ly!=null&&b.y-1<ly&&ly<b.y+b.height+1)return true;for(i=0;i<ts.length;i++){if(ts[i]===t)continue;c=ts[i].getBBox();if(!c.width)continue;if(b.x<c.x+c.width&&c.x<b.x+b.width&&b.y<c.y+c.height&&c.y<b.y+b.height)return true}}catch(e){}return false}
+  function put(t,c,base){t.setAttribute("x",c[0]);t.setAttribute("text-anchor",c[1]);t.setAttribute("y",base+c[2])}
+  function place(t,base,cs,ly){for(var i=0;i<cs.length;i++){put(t,cs[i],base);if(!hit(t,ly))return}put(t,cs[0],base)}
+  function R(o){return [W-8,"end",o]}
+  function Lf(o){return [x0-8+2,"start",o]}
+  thermoLive=function(p){
+    while(lg.firstChild)lg.removeChild(lg.firstChild);
+    if(p==null||p<min||p>max){
+      hl.setAttribute("y1",y(REF));hl.setAttribute("y2",y(REF));put(ht,R(16),y(REF));ht.textContent="Hoy 124,90";
+      hl.setAttribute("data-tip",hlTip);return;
+    }
+    var ps=p.toFixed(2).replace(".",","),below=p<REF;
+    hl.setAttribute("y1",y(p));hl.setAttribute("y2",y(p));ht.textContent="En vivo "+ps;
+    hl.setAttribute("data-tip","<b>Precio en vivo</b><br>"+ps+" USD (IBKR)");
+    lg.appendChild(S("line",{x1:x0-8,x2:W-8,y1:y(REF),y2:y(REF),style:"stroke:var(--clay);stroke-width:1.4;stroke-dasharray:3 4;opacity:.7","data-tip":"<b>Precio de la tesis</b><br>124,90 USD (intradía del 25-nov-2026)"}));
+    var tt=S("text",{x:W-8,y:-100,"text-anchor":"end","class":"ax"},"Tesis 124,90");lg.appendChild(tt);
+    place(ht,y(p),(below?[17,-7,30,-20,43,-33]:[-7,17,-20,30,-33,43]).map(R),y(REF));
+    place(tt,y(REF),(below?[R(-6),R(15),Lf(-5),Lf(14)]:[R(15),R(-6),Lf(14),Lf(-5)]).concat(below?[R(-19),R(28)]:[R(28),R(-19)]),y(p));
+    bindTips(lg);
+  };
+  bindTips(el);
+}
+var CH={thermo:thermo};
+$$("[data-chart]").forEach(function(el){var fn=CH[el.getAttribute("data-chart")];if(fn)fn(el)});
+
+/* ---------- cuadernos (solo este navegador) ---------- */
+function note(ta,btn,msg,key){
+  var t=$(ta),b=$(btn),m=$(msg);
+  try{var v=localStorage.getItem(key);if(v)t.value=v}catch(e){}
+  b.addEventListener("click",function(){
+    try{localStorage.setItem(key,t.value);m.textContent="Guardado en este navegador el "+new Date().toLocaleDateString("es-PE")+"."}catch(e){m.textContent="Este navegador no permite guardar. Copia el texto a otro lugar."}
+  });
+}
+note("#p0","#p0save","#p0msg","spcx_p0_2026");
+note("#p11","#p11save","#p11msg","spcx_p11_2026");
+
+/* ---------- precio en vivo (conector IBKR del lector) ---------- */
+var IB="Interactive Brokers (IBKR)",INPUT={contract_id:890493863,exchange:"NASDAQ",market_data_names:["last","change","prior_close","top_status"]};
+var box=$("#live"),lSt=$("#liveSt"),lP=$("#liveP"),lC=$("#liveC"),lZ=$("#liveZ"),lM=$("#liveM"),lBtn=$("#liveBtn"),good=null,MCP=null;
+function f2(n){return n.toFixed(2).replace(".",",").replace(/\B(?=(\d{3})+(?!\d))/g,".")}
+function f0(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,".")}
+function hhmm(ms){try{return new Date(ms).toLocaleString("es-PE",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"America/Lima"})+" (Lima)"}catch(e){return ""}}
+function zona(p){
+  var c=" La compra sigue bloqueada aunque el precio entre: B4 cerrado, KO-2 y KO-3 sin resolver (gate del 31-mar-2027), beta degradada y candado A obligatorio en sesión limpia antes de cualquier propuesta.";
+  if(p<20)return "En zona de ganga (≤20 USD)."+c;
+  if(p<=29)return "Dentro de la zona de compra (20 a 29 USD)."+c;
+  if(p<40)return "En la parte baja de la banda de valor (28 a 58; central ≈40), por encima de la zona de compra (≤29): valor razonable sin margen. Toca la alerta (cierre ≤58): reabrir los Pasos 5 y 9.";
+  if(p<=58)return "Dentro de la banda de valor (28 a 58 USD; central ≈40): valor razonable sin margen. Alerta activa (cierre ≤58): reabrir los Pasos 5 y 9 con el 10-K FY2026.";
+  var m=(p/58).toFixed(1).replace(".",",");
+  return "Sobrevalorado: a "+m+"× el techo de la banda de valor (28 a 58 USD)"+(p>110?" y por encima del caso muy optimista corregido (≈104 a 110)":"")+". NO, compra 0% del NAV (también vía ETP apalancados)."+(p>=126?" Solo el escenario alcista a WACC 10% (≈126) llega aquí.":"");
+}
+function off(msg){box.className="live";lSt.textContent="Precio en vivo no disponible";lP.textContent="·";lC.textContent="";lZ.textContent="Referencia de la tesis: 124,90 USD (intradía del 25-nov-2026).";lM.textContent=msg;thermoLive(null)}
+function render(pl,cache){
+  if(typeof pl==="string"){try{pl=JSON.parse(pl)}catch(e){pl=null}}
+  if(!pl||typeof pl!=="object")return;
+  var last=pl.last||{},ch=pl.change||{},st=(pl["top-status"]||{}).status||"";
+  var p=typeof last.price==="number"?last.price:(good?good.p:null);
+  if(p==null){lSt.textContent="Precio en vivo · sin operaciones recientes";return}
+  good={p:p};lBtn.hidden=true;
+  box.className="live on";
+  var estado=st==="REALTIME"?"tiempo real":st==="DELAYED"?"diferido":st==="FROZEN"||st==="FROZEN_DELAYED"?"congelado (mercado cerrado)":st?st.toLowerCase():"";
+  lSt.textContent="Precio en vivo · IBKR"+(estado?" · "+estado:"")+(last.halted?" · cotización suspendida":"")+(last.is_close?" · cierre":"");
+  lP.textContent=f2(p)+" USD";
+  if(typeof ch.change_pct==="number"){lC.textContent=(ch.change_pct>=0?"+":"")+ch.change_pct.toFixed(2).replace(".",",")+"% hoy";lC.className="lc "+(ch.change_pct>=0?"up":"dn")}else{lC.textContent=""}
+  var vsRef=(p/REF-1)*100;
+  lZ.textContent=zona(p);
+  var t=last.ts?hhmm(last.ts*1000):"",act=cache&&cache.storedAt?hhmm(cache.storedAt):hhmm(Date.now());
+  lM.textContent=(vsRef>=0?"+":"")+vsRef.toFixed(1).replace(".",",")+"% frente a la referencia de la tesis (124,90). Sin posición en la tesis. "+(t?"Última operación "+t+". ":"")+"Consultado "+act+".";
+  thermoLive(p);
+}
+function onErr(e){
+  var c=(e&&e.code)||"upstream_error";
+  if(c==="not_granted"||c==="capability_disabled"||c==="capability_removed"){off("Esta vista no puede usar conectores. Abre la página en claude.ai para ver el precio en vivo.");return}
+  if(c==="needs_reauth"){good=null;off("Reconecta Interactive Brokers en claude.ai → Ajustes → Conectores.");return}
+  if(c==="server_not_connected"||c==="server_not_found"){good=null;off("Añade el conector Interactive Brokers en claude.ai → Ajustes → Conectores.");return}
+  if(c==="selection_required"){good=null;off("Tienes más de un conector de Interactive Brokers: elige uno cuando claude.ai lo pregunte.");return}
+  if(c==="blocked_by_policy"){good=null;off("La política de tu organización bloquea esta consulta de IBKR.");return}
+  if(c==="approval_required"||c==="not_in_manifest"||c==="consent_required"){good=null;off("La página necesita tu permiso para leer el precio desde tu cuenta de IBKR.");lBtn.hidden=false;return}
+  if(c==="user_changed")return;
+  if(good){box.className="live stale";lSt.textContent="Precio en vivo · no se pudo actualizar, último dato visible";}
+  else off("IBKR no respondió ("+c+"). Se reintentará en la próxima actualización.");
+}
+lBtn.addEventListener("click",function(){
+  if(!MCP)return;lBtn.disabled=true;
+  MCP.callTool(IB,"get_price_snapshot",INPUT).then(function(r){render(r.payload,r.cache)}).catch(onErr).then(function(){lBtn.disabled=false});
+});
+(function boot(){
+  var c=window.claude;
+  if(!c||typeof c.use!=="function"){off("Abre la página en claude.ai, con el conector de Interactive Brokers, para ver el precio en vivo.");return}
+  c.use("mcp").then(function(mcp){
+    if(!mcp){off("Abre la página en claude.ai, con el conector de Interactive Brokers, para ver el precio en vivo.");return}
+    MCP=mcp;
+    lSt.textContent="Precio en vivo · pidiendo el dato a IBKR…";
+    /* consulta directa cada 30 s (pausada con la pestaña oculta); la primera es la que puede pedir permiso */
+    var busy=false,stop=false,timer=null;
+    function tick(){
+      if(busy||stop)return;busy=true;
+      mcp.callTool(IB,"get_price_snapshot",INPUT,{cache:false}).then(function(r){render(r.payload,null)},function(e){
+        var c=e&&e.code;onErr(e);
+        if(c==="needs_reauth"||c==="server_not_connected"||c==="server_not_found"||c==="blocked_by_policy"||c==="approval_required"||c==="not_in_manifest"||c==="consent_required"||c==="not_granted"||c==="capability_disabled"||c==="capability_removed"||c==="user_changed"||c==="selection_required")stop=true;
+      }).then(function(){busy=false});
+    }
+    tick();
+    timer=setInterval(function(){if(!document.hidden)tick()},30000);
+    document.addEventListener("visibilitychange",function(){if(!document.hidden)tick()});
+    lBtn.addEventListener("click",function(){stop=false});
+  },function(){off("Precio en vivo no disponible en esta vista.")});
+})();
+})();
+</script>
+</body></html>
