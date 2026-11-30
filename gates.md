@@ -1,5 +1,5 @@
 # Gates de falsificación y decisiones abiertas
-Actualizado: **2026-08-21**, con adendas del **2026-09-06**, **2026-09-14**, **2026-10-13** y **2026-11-18**. `vigia-gates` lee este
+Actualizado: **2026-08-21**, con adendas del **2026-09-06**, **2026-09-14**, **2026-10-13** y **2026-11-18**; entrada nueva SPCX el **2026-11-30** (registrada a pedido de Felipe). `vigia-gates` lee este
 archivo y PROPONE actualizaciones; Felipe aprueba.
 Fuente de esta actualización: `Metodo_Nuevo/2026-07-26_Seleccion_27/PROPUESTA_gates_2026-08-21.md`
 (5 agentes, verificación contra EDGAR), aprobada por Felipe el 21-ago-2026.
@@ -424,6 +424,41 @@ documento final, sin cambiar la dirección del veredicto pero sí su calidad.
 Documento: `Tesis/WMT/2026-09-12_UltraTesis_WMT_metodo12_borrador.md` (los 12 pasos) · PDF maquetado
 (formato Economist, 17 págs.): `Tesis/WMT/2026-09-12_Tesis_Ultra_WMT_v1.pdf`.
 
+### SPCX — primera tesis bajo el método nuevo (25-nov-2026, anexo 30-nov-2026), NO (motivo precio) · [CADUCA: 2027-11-25]
+**Sin posición viva.** Registrada en este archivo el 30-nov-2026 a pedido de Felipe (la tesis del 25-nov solo
+dejaba un borrador, sin escribirlo aquí). Precio de la tesis: US$124,90 (intradía 25-nov, IBKR); precio al
+anexo: **US$132,63** (IBKR, 29-nov-2026).
+
+**Veredicto: NO, motivo precio (candado C). Compra 0% del NAV, también vía ETP apalancados.** Banda de valor
+28-58 (central ≈40, WACC de mercado 12,1%, banda 10,1-14,6%); zona de compra 20-29; techo alcista explícito
+(muy optimista por unidad a WACC 12%, corregido por el abogado-diablo) ≈104-110; ponderado razonable ≈51.
+Knock-outs: ninguno dispara limpio; **KO-2 ambiguo con sesgo a dispara** (FCF ≤ 0 tres periodos) y **KO-3
+ambiguo** (ROIC incremental ≈2%, ≈4,3% ex-Cursor). C-11 indefinido (5,5 meses de historial). B4 cerrado.
+
+**Reaperturas obligatorias por fundamental:**
+1. **31-mar-2027 — 10-K FY2026.** KO-3 recalculado (ROIC incremental de SI ex-Cursor y ex-obra en curso):
+   <5% con la cláusula de 90 días intacta → dispara; ≥10% anualizado → se descarta. F5, las tres a la vez:
+   (a) Anthropic no cancelable hasta ≥2029 o cliente nuevo de SI ≥10% a ≥3 años; (b) margen de SI del 4T26
+   ≥15%; (c) margen de Connectivity del 4T26 ≥46% → re-ejecutar el Paso 9. Añadido el 30-nov: incorporar la
+   tasa implícita del arrendamiento de Apollo como costo de capital marginal de SI.
+2. **30-abr-2027 — cierre de la ventana de cancelación de Anthropic.** Un 8-K de no renovación o de recorte
+   del cliente B mata el caso alcista en el acto, sea cuando sea.
+
+**Alerta de precio:** cierre ≤ US$58 → reabrir Pasos 5 y 9. **Falsables F1-F4** con revisión en el 10-K FY2027
+(31-mar-2028) y F3 en el 10-Q 3T27 (30-nov-2027): tabla del Paso 12 de la tesis.
+
+**Anexo 30-nov-2026 (sin cambio de veredicto):** (i) la FCC aprobó el 25-nov, condicionalmente, hasta 1 M de
+satélites de cómputo «Starmind» (hitos de despliegue 2033/2035/2038, por encima de 600 km aplazado). La IA orbital
+sigue en cero en el caso base. (ii) Apollo y Goldman colocaron el 20-nov ≈44 mil M en bonos al 7,66-8,36% para
+las GPUs de SpaceX. Es INFERENCIA que se trata del mismo arrendamiento marco de ≈40 mil M del 8-K del 26-oct,
+ampliado, y no deuda adicional. Lo nuevo es el costo: ≈8% frente a un retorno de SI de 3,5-8,6% antes de
+impuestos, diferencial ≈0 o negativo. Pendiente: el 8-K de cierre del arrendamiento (monto, tasa implícita, plazo).
+
+**Exposición indirecta ya existente:** Google posee el 7,2% de la clase A; GOOGL es posición viva.
+
+Documento: `Tesis/SPCX/2026-11-25_UltraTesis_SPCX.html` (12 pasos + anexos del 25-nov y del 30-nov) · artefacto
+vivo: https://claude.ai/artifact/RBfYrtTBD8eBoMyzqmAUQ9.
+
 ### INTU — GATE RESUELTO Y POSICIÓN CERRADA (25-ago-2026)
 **Posición: 0 acciones.** Se vendieron las 24 (12 a 370,55 el 24-ago antes del reporte; 12 a ~320,09
 el 25-ago tras el reporte). Precio medio 345,32 · coste medio 262,23 · **P&L +1.991,87 = +31,7%**.
@@ -672,3 +707,7 @@ tocarse hasta que esa pregunta se decida explícitamente.
     abr-2027. Documento: `Tesis/ESLOY/2026-09-03_UltraTesis_ESLOY.md` (§11-ter) + PDF v1.2 (canon
     Economist) + `_Ultra Tesis/2026-09-12_UltraTesis_ESLOY_editorial.pdf` (prueba de formato editorial
     Deckers, solo para ESLOY, pendiente de decidir si se adopta como estándar de la casa).
+12. **C-11 para OPV con menos de 24 meses de historial (abierta 25-nov-2026, registrada 30-nov).** En SPCX el test de
+    alcanzabilidad quedó INDEFINIDO: no hay 24 meses de cierres. Adaptarlo es una recalibración del método
+    (paso / candado / antes / después / motivo) que no se hace en la misma sesión que otro ajuste (C6).
+    Mismo grupo de convenciones pendientes: SBC/FCF con FCF ≤ 0 y «estructural» en ROIC < WACC (también ORCL).
