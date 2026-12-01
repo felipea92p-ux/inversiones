@@ -1,0 +1,307 @@
+<title>Cloudflare, pagado en acciones</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* Layout: columna de lectura de 68ch con bandas anchas para gráficos y tablas; misma serie visual que ORCL y NVDA. */
+:root{
+  --paper:#faf9f5; --paper2:#f3f1e8; --card:#fffefb;
+  --ink:#141413; --ink2:#3a3935; --muted:#6a685f;
+  --line:#e8e6dc; --line2:#d5d2c4;
+  --clay:#d97757; --clay-ink:#b0502c; --clay-bg:#f8e5dc;
+  --sky:#6a9bcc; --sky-ink:#3b6b9a; --sky-bg:#e2ecf5;
+  --moss:#788c5d; --moss-ink:#566741; --moss-bg:#e8eddf;
+  --stone:#b0aea5;
+  --serif:'Lora',Georgia,'Times New Roman',serif;
+  --sans:'Poppins','Helvetica Neue',Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#141413;--paper2:#1c1b19;--card:#1d1c1a;--ink:#faf9f5;--ink2:#d9d7cc;--muted:#a6a499;--line:#2f2e2a;--line2:#413f39;--clay:#e18a6b;--clay-ink:#efa88e;--clay-bg:#3a2820;--sky:#7fb0dd;--sky-ink:#a3c8e8;--sky-bg:#212d39;--moss:#93a876;--moss-ink:#b2c498;--moss-bg:#272e20;--stone:#6f6d64;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#141413;--paper2:#1c1b19;--card:#1d1c1a;--ink:#faf9f5;--ink2:#d9d7cc;--muted:#a6a499;--line:#2f2e2a;--line2:#413f39;--clay:#e18a6b;--clay-ink:#efa88e;--clay-bg:#3a2820;--sky:#7fb0dd;--sky-ink:#a3c8e8;--sky-bg:#212d39;--moss:#93a876;--moss-ink:#b2c498;--moss-bg:#272e20;--stone:#6f6d64;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.65;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 4rem}
+h1,h2,h3{font-family:var(--sans);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:clamp(2rem,5vw,3rem);font-weight:600;letter-spacing:-.01em}
+h2{font-size:1.45rem;font-weight:600}
+h3{font-size:1rem;font-weight:600}
+p{margin:0}
+a{color:var(--sky-ink)}
+strong{font-weight:600}
+.col{max-width:68ch;margin-inline:auto;display:grid;gap:1rem}
+.wide{max-width:1000px;margin-inline:auto}
+.kick{font-family:var(--sans);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.hero{padding-block:3rem 2rem;display:grid;gap:1.25rem}
+.lede{font-size:1.15rem;color:var(--ink2)}
+.verdict{border:1.5px solid var(--clay);background:var(--clay-bg);border-radius:6px;padding:1.25rem 1.4rem;display:grid;gap:.5rem}
+.verdict .big{font-family:var(--sans);font-size:1.6rem;font-weight:600;color:var(--clay-ink)}
+.verdict p{color:var(--ink2)}
+.state{font-family:var(--sans);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--clay-ink);font-weight:500}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.75rem}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.85rem 1rem;display:grid;gap:.15rem;min-width:0}
+.kpi .k{font-family:var(--sans);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.kpi .v{font-family:var(--sans);font-size:1.5rem;font-weight:600;font-variant-numeric:tabular-nums}
+.kpi .d{font-size:.85rem;color:var(--muted);line-height:1.4}
+.kpi.bad .v{color:var(--clay-ink)}
+.kpi.good .v{color:var(--moss-ink)}
+.sec{padding-block:2.5rem 0;display:grid;gap:1.1rem}
+.sec + .sec{border-top:1px solid var(--line);margin-top:2.5rem}
+.step{font-family:var(--sans);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--sky-ink);font-weight:500}
+.quote{border-left:3px solid var(--stone);padding:.4rem 0 .4rem 1rem;font-style:italic;color:var(--ink2)}
+.quote small{display:block;font-style:normal;font-family:var(--sans);font-size:.75rem;color:var(--muted);margin-top:.3rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem}
+.box{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:grid;gap:.5rem;min-width:0}
+.box.clay{border-color:var(--clay);background:var(--clay-bg)}
+.box.moss{border-color:var(--moss);background:var(--moss-bg)}
+.box.sky{border-color:var(--sky);background:var(--sky-bg)}
+.box ul{margin:0;padding-left:1.1rem;display:grid;gap:.35rem}
+.tg{display:inline-block;font-family:var(--sans);font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;border-radius:3px;padding:.05rem .35rem;margin-right:.3rem;vertical-align:.1em;font-weight:600}
+.tg.h{background:var(--moss-bg);color:var(--moss-ink)}
+.tg.i{background:var(--sky-bg);color:var(--sky-ink)}
+.tg.s{background:var(--clay-bg);color:var(--clay-ink)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.88rem;font-family:var(--sans)}
+th,td{text-align:left;padding:.6rem .75rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--muted);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:.1rem .55rem;white-space:nowrap}
+.pill.fire{background:var(--clay);color:var(--paper)}
+.pill.ok{background:var(--moss-bg);color:var(--moss-ink)}
+.pill.weak{background:var(--clay-bg);color:var(--clay-ink)}
+.src{font-size:.78rem;color:var(--muted);font-family:var(--sans)}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1rem;display:grid;gap:.6rem}
+.chart svg{width:100%;height:auto;display:block}
+.chart .cap{font-family:var(--sans);font-size:.8rem;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:.9rem;font-family:var(--sans);font-size:.78rem;color:var(--ink2)}
+.legend span::before{content:"";display:inline-block;width:.75rem;height:.75rem;border-radius:2px;margin-right:.35rem;vertical-align:-.1em;background:var(--c)}
+.widget{background:var(--card);border:1px solid var(--line2);border-radius:6px;padding:1.1rem;display:grid;gap:.9rem}
+.widget label{font-family:var(--sans);font-size:.85rem;color:var(--ink2);display:grid;gap:.3rem}
+.widget input[type=range]{width:100%;accent-color:var(--sky-ink)}
+.widget .out{font-family:var(--sans);display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem}
+.widget .out div{background:var(--paper2);border-radius:4px;padding:.6rem .75rem;display:grid;gap:.1rem}
+.widget .out b{font-size:1.25rem;font-variant-numeric:tabular-nums;font-weight:600}
+.widget .out small{color:var(--muted);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase}
+.note{font-size:.9rem;color:var(--muted)}
+input:focus-visible,a:focus-visible{outline:2px solid var(--sky-ink);outline-offset:2px}
+</style>
+
+<header class="wide hero">
+  <p class="kick">Ultra Tesis · método de 12 pasos · Cloudflare, Inc. (NYSE: NET) · 1-dic-2026</p>
+  <h1>Cloudflare, pagado en acciones</h1>
+  <p class="lede col" style="margin:0;max-width:68ch">Un negocio que crece al 39% y que ningún cliente controla. Pero cada dólar de caja que genera viene con casi dos dólares de sueldo pagados en acciones nuevas. Al dueño, ese crecimiento todavía no le ha dejado nada.</p>
+  <div class="verdict">
+    <span class="state" id="vstate">Proceso cerrado en el Paso 2 · verificador adversarial: knock-out confirmado, razonamiento corregido</span>
+    <p class="big">NO, por knock-out (SBC &gt; 50% del FCF, tres años seguidos y TTM)</p>
+    <p>El método termina donde dispara un knock-out, así que no hay precio justo, ni tramo de compra, ni tamaño. La compra nueva es 0% del NAV y no tienes posición (IBKR, 1-dic). El caso se reabre si dos ejercicios fiscales completos seguidos tienen el SBC por debajo del 50% del FCF. Primera lectura posible: el 10-K FY2026 <code>[CADUCA: 2027-03-15]</code>. Este documento se hizo por tu orden («quiero la tesis hazla») después de que el Paso 1 (círculo de competencia) <strong>no pasara</strong>. Eso queda registrado y sellado. Una de las condiciones del knock-out admite dos lecturas. Con la otra no dispararía, pero el NO se mantendría por el círculo de competencia.</p>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><div class="k">Precio 1-dic</div><div class="v">319,50</div><div class="d">+62% en el año · máx. 52 sem. 370,00 · mín. 158,84 (IBKR, tiempo real)</div></div>
+    <div class="kpi good"><div class="k">Ingresos 3T26</div><div class="v">+39%</div><div class="d">782,5 M en el trimestre · TTM 2.733 M · RPO corriente +37%</div></div>
+    <div class="kpi bad"><div class="k">SBC / FCF a 12 meses</div><div class="v">176%</div><div class="d">565,4 M de SBC frente a 322,0 M de FCF · umbral del knock-out: 50%</div></div>
+    <div class="kpi bad"><div class="k">Beneficio del dueño TTM</div><div class="v">−243 M</div><div class="d">FCF 322,0 − SBC 565,4 · incluye ≈159 M del recorte de mayo; sin él, ≈−84 M · negativo cada año desde 2022</div></div>
+  </div>
+</header>
+
+<main>
+<section class="col sec">
+  <p class="step">Pasos 0 y 1 · sellados antes de abrir un solo filing</p>
+  <h2>Lo que creías y lo que dice el 10-K</h2>
+  <div class="quote">«gana dinero cobrando de las sucripciones por el servicio de alojamiento, dominios y heramientas digitales»<small>Tu monólogo del Paso 0, literal · inclinación: «Inclinado a comprar» · sello nº4</small></div>
+  <div class="quote">«El mejor lugar para construis sitios web y eso va en aumento»<small>Tu frase del Paso 1, literal · sello nº2</small></div>
+  <p>Lo que describes es el negocio de GoDaddy: alquilar el espacio donde vive una web y venderle el dominio. Cloudflare casi nunca aloja la web. Su red se pone <strong>delante</strong> de ella, entre el visitante y el servidor donde la web vive, que es de otra empresa. Ahí cobra por tres cosas:</p>
+  <div class="three">
+    <div class="box"><h3>Proteger y acelerar</h3><p>Frena ataques que tumban sitios (DDoS), filtra bots y tráfico malicioso, y entrega el contenido desde la ciudad más cercana al visitante. Es el origen de la empresa.</p><p class="src">10-K FY25, Item 1, «Application Services»</p></div>
+    <div class="box"><h3>Ser la red de la empresa</h3><p>Reemplaza el hardware con el que una empresa conecta y vigila a sus colaboradores (VPN, firewalls) por servicios en su red, bajo el modelo llamado Zero Trust.</p><p class="src">10-K FY25, Item 1, «SASE Platform»</p></div>
+    <div class="box"><h3>Ejecutar código</h3><p>Deja que los desarrolladores corran sus aplicaciones, y cada vez más IA, directamente en sus servidores repartidos por el mundo (Workers). Es la parte que más se parece a «construir sitios», pero hoy no es el negocio principal.</p><p class="src">10-K FY25, Item 1, «Developer Services»</p></div>
+  </div>
+  <p><span class="tg h">Hecho</span>Ingresos «primarily from sales to our customers of subscriptions to access our network and products». Los contratos con empresas duran de 1 a 3 años y la mayoría no se pueden cancelar. Los planes de pago por uso son mensuales. <span class="src">10-Q 3T26, «Components of Our Results of Operations»</span></p>
+  <p><span class="tg h">Hecho</span>El nivel gratuito usa capacidad ociosa de la red. Esa escala le permite negociar mejor con los proveedores de internet y le abarata el ancho de banda. <span class="src">10-K FY25, Item 1, «Our Network»</span></p>
+  <div class="box clay"><h3>Por qué esto importa más que el knock-out</h3><p>El método detiene la tesis si no puedes nombrar el mecanismo con tus propias palabras. Tu modelo mental era el de otra empresa, así que no notarías la señal de que la tesis se rompe. Para Cloudflare esa señal sería, por ejemplo, que los grandes clientes dejen de sumar productos, y no que se vendan menos dominios. Me pediste seguir igual y la tesis se hizo. Pero esta lectura <strong>no rehace tu Paso 1</strong>: lo que aprendas aquí es jerga prestada. Solo un Paso 1 nuevo, escrito por ti después de leer el 10-K tú solo, podría habilitar una compra.</p></div>
+</section>
+
+<section class="col sec">
+  <p class="step">Paso 2 · knock-outs binarios, solo con filing primario</p>
+  <h2>Uno dispara sin discusión y otro dispara con matices</h2>
+</section>
+<div class="wide" style="margin-top:1rem">
+  <div class="tbl"><table>
+    <thead><tr><th>Knock-out</th><th>Resultado</th><th>Dato</th><th>Fuente</th></tr></thead>
+    <tbody>
+      <tr><td>SBC &gt; 50% del FCF ajustado ≥3 años, sin recompras ni tendencia a la baja</td><td><span class="pill fire">Dispara</span></td><td>229% (2023) · 203% (2024) · 173% (2025) · 176% (TTM). Sin recompras. El cociente baja porque sube el FCF, no porque baje el SBC: este se queda en ≈21% de los ingresos. Con una lectura literal de la condición «sin tendencia decreciente» no dispararía; ver abajo.</td><td class="src">10-K FY25 MD&amp;A, FCF de 3 años · 10-Q 3T26, flujos · 8-K 5-nov-2026</td></tr>
+      <tr><td>ROIC &lt; WACC estructural ≥3 años</td><td><span class="pill weak">Dispara en GAAP</span></td><td>Resultado operativo GAAP negativo todos los años 2019-2025 y −384,8 M en TTM. El margen non-GAAP está plano en ≈14-14,5% desde 2024. La pérdida GAAP es casi entera el SBC: es el mismo hecho que el knock-out anterior, no uno nuevo.</td><td class="src">10-K FY25 y 10-Q 3T26, estado de resultados</td></tr>
+      <tr><td>Concentración de cliente &gt;50%</td><td><span class="pill ok">No</span></td><td>Ningún cliente supera el 10% de los ingresos en 2023, 2024 ni 2025</td><td class="src">10-K FY25, Item 1</td></tr>
+      <tr><td>Restatement</td><td><span class="pill ok">No</span></td><td>El 10-K/A del 29-abr-2026 solo añade la Parte III (gobierno y retribución)</td><td class="src">10-K/A FY25, nota explicativa</td></tr>
+      <tr><td>VIE</td><td><span class="pill ok">No</span></td><td>Sociedad de Delaware, con propiedad directa</td><td class="src">10-K FY25, portada</td></tr>
+      <tr><td>Solvencia inminente</td><td><span class="pill ok">No</span></td><td>Caja y valores 5.128,7 M frente a 4.500 M de principal en bonos convertibles (2030 y 2031). Sin going concern. La línea de crédito (400 M, sin usar) tiene un covenant de apalancamiento que se cumple</td><td class="src">8-K 5-nov-2026 · 10-Q 3T26</td></tr>
+    </tbody>
+  </table></div>
+</div>
+
+<section class="col sec" style="border-top:0;margin-top:0">
+  <h3>El dinero que el dueño no ve</h3>
+  <p>La empresa presenta un flujo de caja libre (FCF) positivo y creciente. Ese número no descuenta los sueldos que paga en acciones nuevas (SBC). Esas acciones las pagas tú como accionista, porque tu porcentaje del negocio se achica cada trimestre. Si se restan, el «beneficio del dueño» ha sido negativo cada año y empeoró de 2023 a 2025. Los −243 M de los últimos doce meses incluyen unos 159 M del recorte de plantilla de mayo; sin ese recorte serían unos −84 M, una mejora que todavía no saca la cifra de terreno negativo.</p>
+</section>
+<div class="wide" style="margin-top:1rem">
+  <figure class="chart" style="margin:0">
+    <div class="legend"><span style="--c:var(--moss)">FCF de la empresa</span><span style="--c:var(--clay)">SBC (sueldos en acciones)</span><span style="--c:var(--ink)">Beneficio del dueño (FCF − SBC)</span></div>
+    <svg id="ch1" viewBox="0 0 900 340" role="img" aria-label="FCF, SBC y beneficio del dueño 2022 a TTM 3T26, en millones de dólares"></svg>
+    <figcaption class="cap">Millones de USD. TTM = doce meses al 30-sep-2026. Fuentes: 10-K FY24 y FY25 (conciliación de FCF y estado de flujos), 10-Q 3T25 y 3T26. FCF = flujo operativo − compras de equipo − software capitalizado (definición de la propia empresa).</figcaption>
+  </figure>
+</div>
+
+<div class="wide" style="margin-top:1.5rem">
+  <div class="two">
+    <figure class="chart" style="margin:0">
+      <h3>SBC como % del FCF, frente al umbral</h3>
+      <svg id="ch2" viewBox="0 0 440 260" role="img" aria-label="SBC sobre FCF: 229, 203, 173 y 176 por ciento frente al umbral del 50%"></svg>
+      <figcaption class="cap">Para salir del knock-out, el cociente tendría que bajar más de 120 puntos. Con la mejor pendiente observada (−28 pp/año) tardaría unos 4 años. Y la bajada viene del FCF y de los intereses que cobra sobre su caja, no de pagar menos en acciones: sin esos intereses, el cociente operativo está plano cerca del 280%.</figcaption>
+    </figure>
+    <figure class="chart" style="margin:0">
+      <h3>Acciones medias en circulación</h3>
+      <svg id="ch3" viewBox="0 0 440 260" role="img" aria-label="Acciones medias básicas de 326 a 357 millones entre 2022 y el 3T26"></svg>
+      <figcaption class="cap">Millones de acciones básicas medias (XBRL). +9,4% desde 2022, sin recompras que compensen. La guía del 4T26 usa 379 M de acciones diluidas.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section class="col sec">
+  <p class="step">Lo que el knock-out no niega</p>
+  <h2>El negocio es bueno. El problema es quién se queda con lo que produce.</h2>
+  <p>Un knock-out no es un juicio sobre el producto. Estos hechos van a favor de Cloudflare y conviene no perderlos de vista, porque son los que te harán dudar de este NO cada vez que la acción suba:</p>
+  <div class="two">
+    <div class="box moss"><h3>A favor</h3><ul>
+      <li><span class="tg h">Hecho</span>Crecimiento acelerándose: +39% en el 3T26, el más rápido en casi cuatro años según la empresa.</li>
+      <li><span class="tg h">Hecho</span>Clientes que pagan &gt;100.000 USD al año: 2.756 (2023) → 3.497 → 4.298 → 5.006 (3T26).</li>
+      <li><span class="tg h">Hecho</span>Ningún cliente pesa más del 10%. Más de 332.000 clientes de pago en más de 190 países.</li>
+      <li><span class="tg h">Hecho</span>Caja y valores (5.129 M) por encima del principal de sus bonos (4.500 M).</li>
+    </ul></div>
+    <div class="box clay"><h3>En contra, más allá del SBC</h3><ul>
+      <li><span class="tg h">Hecho</span>El margen bruto cae: 74,0% → 71,2% (3T25 → 3T26). La IA exige servidores con GPU.</li>
+      <li><span class="tg h">Hecho</span>Las compras de equipo suben al 16% de los ingresos en el 3T26 (15% un año antes). El margen de FCF baja de 13% a 10%.</li>
+      <li><span class="tg h">Hecho</span>En mayo de 2026 recortó cerca del 20% de la plantilla (cargo de hasta 165 M) para un modelo «agentic AI-first». <span class="tg i">Inferencia</span>Sin partidas puntuales, el SBC del 3T26 creció entre un 14% y un 21% interanual, menos que los ingresos (+39%).</li>
+      <li><span class="tg h">Hecho</span>Nuevo bono convertible en ago-2026 (vence en 2031): más dilución potencial si convierte.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="col sec">
+  <p class="step">Contexto, no veredicto · el proceso ya terminó en el Paso 2</p>
+  <h2>Lo que el precio de hoy da por hecho</h2>
+  <p>Esto no sirve para decidir: el knock-out ya decidió. Sirve para ver qué apuesta haces si compras igual. Con la tasa sacada del mercado (WACC ≈10,2%: rendimiento del Tesoro a 10 años 4,93% al 30-nov, más beta 1,30 por prima de mercado 4,20%), a 319,50 el precio exige que Cloudflare crezca, durante diez años y <strong>sin desacelerar ni un año</strong>, al ritmo que elijas abajo. También exige que termine con ese margen de beneficio del dueño, cuando hoy tiene −8,9%.</p>
+  <div class="widget" aria-live="polite">
+    <label for="m">Margen de beneficio del dueño al año 10 (FCF − SBC, sobre ingresos): <strong id="mv">30%</strong>
+      <input id="m" type="range" min="15" max="40" step="1" value="30"></label>
+    <label for="w">WACC: <strong id="wv">10,2%</strong>
+      <input id="w" type="range" min="8.2" max="12.2" step="0.1" value="10.2"></label>
+    <div class="out">
+      <div><small>Crecimiento anual exigido</small><b id="o1">–</b></div>
+      <div><small>Ingresos al año 10</small><b id="o2">–</b></div>
+      <div><small>Veces los ingresos de hoy</small><b id="o3">–</b></div>
+    </div>
+    <p class="note">Supuestos: ingresos TTM 2.732,9 M; el margen del dueño va en línea recta de −8,9% al valor elegido; crecimiento perpetuo 4%; 379 M de acciones diluidas; caja neta 628,7 M sobre el principal de los bonos. Que el crecimiento no se frene en diez años es un supuesto <em>generoso</em>: con cualquier frenado, la cifra exigida sube. <span class="tg s">Supuesto</span> La prima de mercado de 4,20% es la última registrada en el repo (Damodaran, 1-oct-2026); no se actualizó hoy.</p>
+  </div>
+  <p>Para dar escala: con un margen terminal del 30% hace falta un crecimiento cercano al 35% anual durante diez años, es decir, unos 54.000 M de ingresos en 2036, 20 veces los de hoy. Muy pocas empresas lo han logrado partiendo de 2.700 M. Esa clase de referencia no se construyó en esta tesis (el Paso 4 no se ejecutó).</p>
+</section>
+
+<section class="col sec">
+  <p class="step">Paso 12 · el veredicto con sus campos</p>
+  <h2>Qué tendría que pasar para volver a mirarla</h2>
+  <div class="tbl"><table>
+    <tbody>
+      <tr><th>Salida</th><td>NO, por knock-out métrico (SBC). Se re-evalúa una vez al año.</td></tr>
+      <tr><th>Compra nueva</th><td>0% del NAV. Sin posición viva (IBKR, 1-dic-2026).</td></tr>
+      <tr><th>Re-entrada</th><td>Dos ejercicios fiscales completos seguidos con SBC (estado de flujos) &lt; 50% del FCF de la empresa, o recompras netas que compensen la dilución durante dos años. <strong>Y además</strong> un Paso 1 nuevo, tuyo y sellado, que nombre el mecanismo correcto.</td></tr>
+      <tr><th>Caducidad</th><td><code>[CADUCA: 2027-03-15]</code> · lectura del 10-K FY2026. Con la tendencia de 2026, no se espera que se cumpla antes del 10-K FY2028.</td></tr>
+      <tr><th>Qué no cambia esto</th><td>Que la acción suba, que el crecimiento acelere o que el FCF «non-GAAP» mejore mientras el SBC crezca más rápido.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="col sec">
+  <p class="step">Gobierno del proceso</p>
+  <h2>Qué se hizo, qué no, y por qué</h2>
+  <ul style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem">
+    <li><strong>Excepciones (sello nº5):</strong> tu orden «quiero la tesis hazla» exceptuó el veto del Paso 1 y la fila 23 (caducidades vencidas sin cerrar), que prohíbe abrir expedientes <em>y</em> emitir veredictos. Que tu orden cubra también el veredicto es mi lectura: <strong>falta tu confirmación</strong>, y sin ella esto es un borrador sin veredicto. Queda escrito que la tesis no podía emitir COMPRAR.</li>
+    <li><strong>Pasos no ejecutados:</strong> del 3 al 11 (foso, scuttlebutt, motor de reinversión, gestión, percepción variante, pre-mortem, valoración, Candado A y monólogo final). El gate duro del Paso 2 prohíbe seguir cuando dispara un knock-out. El DCF inverso de arriba es contexto y no forma parte de un Paso 9.</li>
+    <li><strong>Candado A:</strong> el abogado del diablo es obligatorio antes de una COMPRA. Aquí el riesgo es el contrario (descartar por error), así que el control fue un <code>verificador</code> con contexto limpio y mandato de <em>refutar</em> el knock-out. <span id="verif">Resultado: confirmó las cifras en dos filings independientes y que ninguna definición razonable de FCF baja del 50%. Refutó dos argumentos míos sobre 2026: comparaba 9 meses contra un año entero, y el +52% del SBC incluía partidas puntuales. También refutó que el knock-out fuera «sin ambigüedad»: la condición de tendencia no tiene métrica escrita. La lectura usada aquí («lo que debe bajar es el SBC») es la del texto del propio gate y la que ya eliminó a TTD, WDAY y AMZN. <strong>Te toca ratificarla como regla.</strong></span></li>
+    <li><strong>Sellos:</strong> <code>Tesis/NET/sellos_2026-11-30/SELLOS.md</code>. Paso 0 (A y B), Paso 1, declaraciones y Paso 2, cada uno con su sha256 y su hora UTC.</li>
+  </ul>
+  <p class="src">Fuentes primarias (EDGAR, CIK 1477333): 10-K FY2024 (2025-02-20), 10-K FY2025 (2026-02-26), 10-K/A FY2025 (2026-04-29), 10-Q 1T/2T/3T 2026, 10-Q 3T25, 8-K de resultados 4T25 y 3T26, 8-K/A 7-may-2026 (reestructuración), 8-K 13-ago-2026 (convertibles 2031), DEF 14A 2026, XBRL companyfacts. Mercado: IBKR (precio y posiciones, 1-dic-2026), U.S. Treasury (curva al 30-nov-2026), Yahoo Finance (precios mensuales para la beta, 60 meses).</p>
+</section>
+</main>
+
+<script>
+(function(){
+  const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const fmt=(v,d=0)=>v.toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
+  const NS='http://www.w3.org/2000/svg';
+  function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e}
+  function txt(p,x,y,s,o={}){const t=el('text',Object.assign({x,y,'font-family':'Poppins, Helvetica Neue, Arial, sans-serif','font-size':o.fs||12,fill:o.fill||css('--muted'),'text-anchor':o.a||'middle'},o.attr||{}),p);t.textContent=s;return t}
+
+  // ---- Gráfico 1: FCF, SBC y beneficio del dueño
+  const L=['2022','2023','2024','2025','TTM 3T26'];
+  const FCF=[-39.8,119.5,166.9,260.6,322.0], SBC=[202.8,274.0,338.5,451.5,565.4];
+  const OE=FCF.map((f,i)=>f-SBC[i]);
+  function ch1(){
+    const s=document.getElementById('ch1'); s.innerHTML='';
+    const W=900,H=340,ml=60,mr=20,mt=20,mb=40, lo=-300, hi=600;
+    const y=v=>mt+(hi-v)/(hi-lo)*(H-mt-mb);
+    for(let v=lo;v<=hi;v+=150){el('line',{x1:ml,x2:W-mr,y1:y(v),y2:y(v),stroke:v===0?css('--line2'):css('--line'),'stroke-width':v===0?1.5:1},s);txt(s,ml-8,y(v)+4,fmt(v),{a:'end',fs:11})}
+    const gw=(W-ml-mr)/L.length, bw=gw*0.26;
+    L.forEach((l,i)=>{
+      const cx=ml+gw*i+gw/2;
+      [[FCF[i],css('--moss'),-bw/2-2],[SBC[i],css('--clay'),bw/2+2]].forEach(([v,c,dx])=>{
+        const y0=y(0),y1=y(v);el('rect',{x:cx+dx-bw/2,y:Math.min(y0,y1),width:bw,height:Math.abs(y1-y0),fill:c,rx:2},s);
+        txt(s,cx+dx,(v>=0?y1-5:y1+14),fmt(v),{fs:10.5,fill:css('--ink2')});
+      });
+      txt(s,cx,H-14,l,{fs:12,fill:css('--ink2')});
+    });
+    const pts=OE.map((v,i)=>[ml+gw*i+gw/2,y(v)]);
+    el('polyline',{points:pts.map(p=>p.join(',')).join(' '),fill:'none',stroke:css('--ink'),'stroke-width':2},s);
+    pts.forEach((p,i)=>{el('circle',{cx:p[0],cy:p[1],r:4.5,fill:css('--ink')},s);txt(s,p[0],p[1]+18,fmt(OE[i]),{fs:11,fill:css('--ink'),attr:{'font-weight':600}})});
+  }
+  // ---- Gráfico 2: ratio
+  function ch2(){
+    const s=document.getElementById('ch2'); s.innerHTML='';
+    const W=440,H=260,ml=44,mr=14,mt=24,mb=34, hi=250;
+    const lab=['2023','2024','2025','TTM 3T26'], v=[229,203,173,176];
+    const y=x=>mt+(hi-x)/hi*(H-mt-mb);
+    for(let t=0;t<=hi;t+=50){el('line',{x1:ml,x2:W-mr,y1:y(t),y2:y(t),stroke:css('--line')},s);txt(s,ml-6,y(t)+4,t+'%',{a:'end',fs:10.5})}
+    const gw=(W-ml-mr)/lab.length,bw=gw*.5;
+    lab.forEach((l,i)=>{const cx=ml+gw*i+gw/2;el('rect',{x:cx-bw/2,y:y(v[i]),width:bw,height:y(0)-y(v[i]),fill:css('--clay'),rx:2},s);txt(s,cx,y(v[i])-6,v[i]+'%',{fs:11.5,fill:css('--ink'),attr:{'font-weight':600}});txt(s,cx,H-12,l,{fs:11.5,fill:css('--ink2')})});
+    el('line',{x1:ml,x2:W-mr,y1:y(50),y2:y(50),stroke:css('--ink'),'stroke-width':1.5,'stroke-dasharray':'5 4'},s);
+    txt(s,W-mr-4,y(50)-6,'umbral 50%',{a:'end',fs:11,fill:css('--ink')});
+  }
+  // ---- Gráfico 3: acciones
+  function ch3(){
+    const s=document.getElementById('ch3'); s.innerHTML='';
+    const W=440,H=260,ml=44,mr=14,mt=24,mb=34, lo=320,hi=360;
+    const lab=['2022','2023','2024','2025','3T26'], v=[326.3,333.7,341.4,348.4,357.1];
+    const y=x=>mt+(hi-x)/(hi-lo)*(H-mt-mb);
+    for(let t=lo;t<=hi;t+=10){el('line',{x1:ml,x2:W-mr,y1:y(t),y2:y(t),stroke:css('--line')},s);txt(s,ml-6,y(t)+4,t,{a:'end',fs:10.5})}
+    const gw=(W-ml-mr)/lab.length;
+    const pts=v.map((x,i)=>[ml+gw*i+gw/2,y(x)]);
+    el('polyline',{points:pts.map(p=>p.join(',')).join(' '),fill:'none',stroke:css('--sky-ink'),'stroke-width':2.5},s);
+    pts.forEach((p,i)=>{el('circle',{cx:p[0],cy:p[1],r:4,fill:css('--sky-ink')},s);txt(s,p[0],p[1]-9,fmt(v[i],1),{fs:11,fill:css('--ink')});txt(s,p[0],H-12,lab[i],{fs:11.5,fill:css('--ink2')})});
+    txt(s,ml+4,mt-8,'eje desde 320 M',{a:'start',fs:10});
+  }
+  // ---- Widget DCF inverso (mismo cálculo que valoracion/dcf_inverso.py)
+  const REV0=2732.9, OE0=322.0-565.4, P=319.50, SH=379.0, NETCASH=5128.7-4500.0;
+  function value(c,mt,w,g=.04,n=10){let rev=REV0,m0=OE0/REV0,pv=0;for(let t=1;t<=n;t++){rev*=1+c;const m=m0+(mt-m0)*t/n;pv+=rev*m/Math.pow(1+w,t)}const tv=rev*mt*(1+g)/(w-g)/Math.pow(1+w,n);return (pv+tv+NETCASH)/SH}
+  function solve(mt,w){let lo=0,hi=.8,mid=0;for(let i=0;i<80;i++){mid=(lo+hi)/2;if(value(mid,mt,w)<P)lo=mid;else hi=mid}return mid}
+  function upd(){
+    const m=+document.getElementById('m').value/100, w=+document.getElementById('w').value/100;
+    document.getElementById('mv').textContent=fmt(m*100)+'%'; document.getElementById('wv').textContent=fmt(w*100,1)+'%';
+    const c=solve(m,w), r10=REV0*Math.pow(1+c,10);
+    document.getElementById('o1').textContent=fmt(c*100,1)+'%';
+    document.getElementById('o2').textContent=fmt(r10/1000,1)+' B USD';
+    document.getElementById('o3').textContent=fmt(r10/REV0,1)+'×';
+  }
+  ['m','w'].forEach(id=>document.getElementById(id).addEventListener('input',upd));
+  function draw(){ch1();ch2();ch3()}
+  draw(); upd();
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
